@@ -13,7 +13,7 @@
           <a href="https://t.me/radbesttradingplc" target="_blank" rel="noopener" aria-label="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></a>
         </div>
       </div>
-      <div><h4>Divisions</h4><ul><li><a href="{{ route('coffee') }}">RAD Best Coffee</a></li><li><a href="https://radbesttrading.com/" target="_blank" rel="noopener">RAD Best Trading</a></li><li><a href="{{ route('manufacturing') }}">RAD Best Manufacturing</a></li></ul></div>
+      <div><h4>Divisions</h4><ul><li><a href="{{ route('coffee') }}">RAD Best Coffee</a></li><li><a href="{{ route('trading') }}">RAD Best Trading</a></li><li><a href="{{ route('manufacturing') }}">RAD Best Manufacturing</a></li></ul></div>
       <div><h4>Pages</h4><ul><li><a href="{{ route('home') }}">Home</a></li><li><a href="{{ route('about') }}">About Us</a></li><li><a href="{{ route('gallery') }}">Gallery</a></li><li><a href="{{ route('contact') }}">Contact Us</a></li><li><a href="{{ route('contact') }}#faq">FAQ</a></li></ul></div>
       <div><h4>Visit &amp; Call</h4><ul><li>Garad Mall, 5th Floor, Wello Sefer,<br>Addis Ababa, Ethiopia</li><li><a href="tel:+251903444440">Tel. +251 90 344 4440</a></li><li><a href="tel:+251911212609">Tel. +251 91 121 2609</a></li><li><a href="mailto:info@radbesttrading.com">info@radbesttrading.com</a></li></ul></div>
     </div>

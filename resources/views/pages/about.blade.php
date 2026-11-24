@@ -75,7 +75,7 @@
         <div class="ph"><img src="{{ asset('assets/img/t/coffee-cherries-close.jpg') }}" alt="Hands selecting ripe coffee cherries" width="600" height="800" loading="lazy"></div>
         <div class="tx"><h3>Coffee Export</h3><p>Bringing Ethiopia's finest coffee to the world.</p></div>
       </a>
-      <a class="step rv d1" href="https://radbesttrading.com/" target="_blank" rel="noopener">
+      <a class="step rv d1" href="{{ route('trading') }}">
         <div class="ph"><img src="{{ asset('assets/img/t/trade-armchairs.jpg') }}" alt="Two leather armchairs in a modern office lounge" width="800" height="450" loading="lazy"></div>
         <div class="tx"><h3>Trading</h3><p>Where design meets comfort.</p></div>
       </a>
