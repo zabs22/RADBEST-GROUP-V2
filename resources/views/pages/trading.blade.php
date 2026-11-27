@@ -28,10 +28,19 @@
 <!-- INTRO -->
 <section id="about-trading">
   <div class="wrap about-grid">
-    <div class="about-media rv">
-      <div class="big"><img src="{{ asset('assets/img/t/trade-executive-curved.jpg') }}" alt="Contemporary executive desk in sunlit corner office" width="800" height="450" loading="lazy"></div>
-      <div class="small"><img src="{{ asset('assets/img/t/trade-lounge-swivel.jpg') }}" alt="Tan ergonomic leather swivel chairs with occasional table" width="800" height="450" loading="lazy"></div>
-      <div class="badge-yr"><b>7+</b><small>product lines for<br>the modern workplace</small></div>
+    <div class="about-media triad rv">
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/trade-executive-curved.jpg') }}" alt="Contemporary executive desk in sunlit corner office" width="800" height="450" loading="lazy">
+        <span class="pill">Executive Suites</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/trade-lounge-swivel.jpg') }}" alt="Tan ergonomic leather swivel chairs with occasional table" width="800" height="450" loading="lazy">
+        <span class="pill">Lounge Seating</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/trade-meeting-2.jpg') }}" alt="Boardroom conference table and leather chairs" width="800" height="454" loading="lazy">
+        <span class="pill">Boardroom Systems</span>
+      </div>
     </div>
     <div class="prose">
       <span class="eyebrow rv">Our approach</span>

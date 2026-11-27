@@ -92,7 +92,30 @@ class SiteTest extends TestCase
             ->assertSee('class="about-media triad rv"', false)
             ->assertSee('mfg-facility-overview.jpg', false)
             ->assertSee('coffee-cherries-hands.jpg', false)
-            ->assertSee('trade-executive-curved.jpg', false);
+            ->assertSee('trade-executive-curved.jpg', false)
+            ->assertSee('One standard across three sectors', false)
+            ->assertSee('Group capability', false)
+            ->assertDontSee('Built for <span class="serif">What\'s Next.</span>', false);
+    }
+
+    public function test_about_page_uses_triad_media_and_updated_sections(): void
+    {
+        $this->get('/about')
+            ->assertOk()
+            ->assertSee('class="about-media triad rv"', false)
+            ->assertSee('Founded in 2021 and headquartered at Garad City Mall in Addis Ababa', false)
+            ->assertSee('class="sector-trio rv d3"', false)
+            ->assertDontSee('id="together"', false);
+    }
+
+    public function test_sector_pages_use_triad_media_grids(): void
+    {
+        foreach (['/coffee', '/manufacturing', '/trading'] as $uri) {
+            $this->get($uri)
+                ->assertOk()
+                ->assertSee('class="about-media triad rv"', false)
+                ->assertDontSee('class="badge-yr"', false);
+        }
     }
 
     public function test_trading_page_has_featured_offer_card(): void

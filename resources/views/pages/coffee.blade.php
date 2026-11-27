@@ -32,10 +32,19 @@
 <!-- INTRO -->
 <section id="about-coffee">
   <div class="wrap about-grid">
-    <div class="about-media rv">
-      <div class="big"><img src="{{ asset('assets/img/t/coffee-women-beds.jpg') }}" alt="Women hand-sorting natural coffee cherries on raised drying beds" width="600" height="800" loading="lazy"></div>
-      <div class="small"><img src="{{ asset('assets/img/t/coffee-green-hands.jpg') }}" alt="Washed green coffee beans held in two hands" width="600" height="800" loading="lazy"></div>
-      <div class="badge-yr"><b>3</b><small>iconic origins<br>one export partner</small></div>
+    <div class="about-media triad rv">
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/coffee-women-beds.jpg') }}" alt="Women hand-sorting natural coffee cherries on raised drying beds" width="600" height="800" loading="lazy">
+        <span class="pill">Raised Drying Beds</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/coffee-green-hands.jpg') }}" alt="Washed green coffee beans held in two hands" width="600" height="800" loading="lazy">
+        <span class="pill">Washed Green Lots</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/coffee-tasting.jpg') }}" alt="Specialty coffee cupping and quality assessment" width="800" height="533" loading="lazy">
+        <span class="pill">Quality Cupping</span>
+      </div>
     </div>
     <div class="prose">
       <span class="eyebrow rv">Bringing Ethiopia's finest coffee origins to global markets</span>

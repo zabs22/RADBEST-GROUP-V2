@@ -94,15 +94,15 @@
 <section id="about">
   <div class="wrap about-grid">
     <div class="about-media triad rv">
-      <div class="panel mfg">
+      <div class="tile">
         <img src="{{ asset('assets/img/mfg-facility-overview.jpg') }}" alt="RAD Best Manufacturing 30,000 m² integrated plant in Lege-Tafo" width="1600" height="1067" loading="lazy">
         <span class="pill">Manufacturing</span>
       </div>
-      <div class="panel coffee">
+      <div class="tile">
         <img src="{{ asset('assets/img/t/coffee-cherries-hands.jpg') }}" alt="Specialty Ethiopian coffee cherries at origin" width="600" height="800" loading="lazy">
         <span class="pill">Coffee Export</span>
       </div>
-      <div class="panel trd">
+      <div class="tile">
         <img src="{{ asset('assets/img/t/trade-executive-curved.jpg') }}" alt="Modern executive office solutions from RAD Best Trading" width="800" height="450" loading="lazy">
         <span class="pill">Trading &amp; Interiors</span>
       </div>
@@ -111,7 +111,6 @@
     <div>
       <span class="eyebrow rv">Who we are</span>
       <h2 class="rv d1">One Group. Three Industries. <span class="serif">One Standard.</span></h2>
-      <p class="lead rv d2">Founded in 2021 and headquartered at Garad City Mall in Addis Ababa, RAD Best Business Group is a diversified Ethiopian group spanning specialty coffee export, textile manufacturing and workspace solutions. What connects every business is simple: we hold each product, partner and shipment to the same high standard.</p>
       <div class="pillars">
         <div class="pillar rv d2">
           <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6.5 7 .9-5.1 4.8 1.3 6.9L12 17.8 5.8 21l1.3-6.9L2 9.4l7-.9z"/></svg></div>
@@ -136,10 +135,10 @@
   <div class="wrap">
     <div class="div-head">
       <div>
-        <span class="eyebrow rv">Our businesses</span>
-        <h2 class="rv d1">Built for <span class="serif">What's Next.</span></h2>
+        <span class="eyebrow rv">One standard across three sectors</span>
+        <h2 class="rv d1">Excellence at Scale, <span class="serif">Across Every Division.</span></h2>
       </div>
-      <p class="lead rv d2">Each division serves a distinct market while contributing to one mission. Together they bring expertise, quality and innovation to partners at home and abroad.</p>
+      <p class="lead rv d2">From highland specialty coffee washing stations to our 30,000 m² textile plant and modern corporate showroom, RAD Best Business Group delivers dependable quality at every stage.</p>
     </div>
     <div class="div-grid">
       <article class="card coffee rv">
@@ -173,42 +172,9 @@
   </div>
 </section>
 
-<!-- GROUP CAPABILITIES (3-sector balance) -->
+<!-- GROUP CAPABILITY -->
 <section id="journey">
   <div class="wrap">
-    <div class="journey-head">
-      <div>
-        <span class="eyebrow rv">One standard across three sectors</span>
-        <h2 class="rv d1">Excellence at Scale, <span class="serif">Across Every Division.</span></h2>
-      </div>
-      <p class="lead rv d2">From highland specialty coffee washing stations to our 30,000 m² textile plant and modern corporate showroom, RAD Best Business Group delivers dependable quality at every stage.</p>
-    </div>
-    <div class="steps three">
-      <div class="step rv">
-        <div class="ph"><img src="{{ asset('assets/img/t/coffee-cherries-hands.jpg') }}" alt="Hands holding freshly picked red coffee cherries" width="600" height="800" loading="lazy"></div>
-        <div class="tx">
-          <h3>Specialty Coffee Export</h3>
-          <p>Origin-direct sourcing from Yirgacheffe, Guji and Sidama, with structured quality assurance and dependable export services for international buyers.</p>
-          <a href="{{ route('coffee') }}" class="link-more">Explore Coffee <span class="arr">→</span></a>
-        </div>
-      </div>
-      <div class="step rv d1">
-        <div class="ph"><img src="{{ asset('assets/img/t/mfg-spinning-hall.jpg') }}" alt="Automated yarn spinning hall at Lege-Tafo facility" width="800" height="533" loading="lazy"></div>
-        <div class="tx">
-          <h3>Integrated Manufacturing</h3>
-          <p>Yarn dyeing, automated jacquard weaving and finished garments from our 30,000 m² facility in Lege-Tafo, Addis Ababa.</p>
-          <a href="{{ route('manufacturing') }}" class="link-more">Explore Manufacturing <span class="arr">→</span></a>
-        </div>
-      </div>
-      <div class="step rv d2">
-        <div class="ph"><img src="{{ asset('assets/img/t/trade-executive-suite.jpg') }}" alt="Executive office suite in Garad Mall showroom" width="800" height="452" loading="lazy"></div>
-        <div class="tx">
-          <h3>Workspace &amp; Interiors</h3>
-          <p>Executive furniture, FSL architectural LED lighting, acoustic carpets and glass partitions for corporate and commercial environments.</p>
-          <a href="{{ route('trading') }}" class="link-more">Explore Trading <span class="arr">→</span></a>
-        </div>
-      </div>
-    </div>
     <div class="journey-band rv">
       <img src="{{ asset('assets/img/mfg-facility-overview.jpg') }}" alt="Elevated view of the 30,000 m² manufacturing plant and production lines" width="1600" height="1067" loading="lazy">
       <div class="tx on-dark">
