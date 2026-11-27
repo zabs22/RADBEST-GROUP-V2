@@ -10,7 +10,7 @@
 
 @section('content')
 
-<x-page-hero image="assets/img/mfg-thread.jpg" position="center 50%" :crumbs="[['label' => 'Divisions', 'url' => route('home').'#divisions'], ['label' => 'Manufacturing']]" eyebrow="RAD Best Manufacturing">
+<x-page-hero image="assets/img/mfg-facility-overview.jpg" position="center 40%" :crumbs="[['label' => 'Divisions', 'url' => route('home').'#divisions'], ['label' => 'Manufacturing']]" eyebrow="RAD Best Manufacturing">
   <x-slot:title>Supporting Ethiopia's <span class="serif">Growing Textile Industry.</span></x-slot:title>
   Integrated manufacturing capabilities, from yarn dyeing to finished garments, designed to serve both domestic and international markets.
   <x-slot:ctas>
@@ -19,7 +19,7 @@
   </x-slot:ctas>
   <x-slot:stats>
       <div><b>30,000 m²</b><small>Production facility</small></div>
-      <div><b>153</b><small>Employees</small></div>
+      <div><b>300+</b><small>Employees across the floor</small></div>
       <div><b>3</b><small>Stages under one roof</small></div>
       <div><b>Lege-Tafo</b><small>Addis Ababa</small></div>
   </x-slot:stats>
@@ -28,10 +28,19 @@
 <!-- INTRO -->
 <section id="about-mfg">
   <div class="wrap about-grid">
-    <div class="about-media rv">
-      <div class="big"><img src="{{ asset('assets/img/t/mfg-spinning.jpg') }}" alt="Spinning machines with rows of white yarn packages" width="533" height="800" loading="lazy"></div>
-      <div class="small"><img src="{{ asset('assets/img/t/mfg-ribbons-1.jpg') }}" alt="Colourful woven tapes and elastic" width="533" height="800" loading="lazy"></div>
-      <div class="badge-yr"><b>30,000</b><small>square meters of<br>production space</small></div>
+    <div class="about-media triad rv">
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/mfg-spinning-hall.jpg') }}" alt="Modern yarn spinning hall with automated machinery at Lege-Tafo" width="800" height="533" loading="lazy">
+        <span class="pill">Spinning Hall</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/mfg-tape-inspection.jpg') }}" alt="Operator inspecting jacquard woven elastic tape" width="800" height="533" loading="lazy">
+        <span class="pill">Quality Control</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/mfg-garment-floor.jpg') }}" alt="Industrial garment manufacturing stations" width="800" height="533" loading="lazy">
+        <span class="pill">Garment Floor</span>
+      </div>
     </div>
     <div class="prose">
       <span class="eyebrow rv">Integrated manufacturing</span>
@@ -51,12 +60,12 @@
         <span class="eyebrow rv">What we produce</span>
         <h2 class="rv d1">Commitment to Quality <span class="serif">and a Diverse Range.</span></h2>
       </div>
-      <p class="lead rv d2">Three product lines that follow the textile value chain, each made to client specifications for domestic and export markets.</p>
+      <p class="lead rv d2">Three core production streams that span the textile value chain, manufactured to exact client specifications for domestic and export markets.</p>
     </div>
     <div class="offer-grid">
-      <article class="offer rv"><div class="ph"><img src="{{ asset('assets/img/t/mfg-yarn-cones.jpg') }}" alt="Cones of dyed yarn on a creel" width="650" height="800" loading="lazy"></div><div class="tx"><span class="tagline">01 · Yarn</span><h3>Dyed Yarns</h3><p>High-quality dyed yarns in a range of specifications, suitable for apparel, industrial textiles and commercial manufacturing applications.</p></div></article>
-      <article class="offer rv d1"><div class="ph"><img src="{{ asset('assets/img/t/mfg-lace.jpg') }}" alt="Samples of white lace and trims" width="533" height="800" loading="lazy"></div><div class="tx"><span class="tagline">02 · Fabric</span><h3>Fabrics</h3><p>A fabric portfolio supporting garment production as well as commercial and industrial textile applications, with reliable quality and consistent performance.</p></div></article>
-      <article class="offer rv d2"><div class="ph"><img src="{{ asset('assets/img/t/mfg-ribbons-1.jpg') }}" alt="Woven tapes and finished trims" width="533" height="800" loading="lazy"></div><div class="tx"><span class="tagline">03 · Garments</span><h3>Finished Garments</h3><p>Corporate uniforms, workwear, fashion apparel and custom garments made to client specifications for domestic and export markets.</p></div></article>
+      <article class="offer rv"><div class="ph"><img src="{{ asset('assets/img/t/mfg-yarn-spindles.jpg') }}" alt="Automated precision yarn spindles and spools" width="800" height="533" loading="lazy"></div><div class="tx"><span class="tagline">01 · Yarn</span><h3>Dyed Yarns</h3><p>High-quality dyed yarns in a range of counts and colours, engineered for apparel knitting, industrial sewing and commercial textile applications.</p></div></article>
+      <article class="offer rv d1"><div class="ph"><img src="{{ asset('assets/img/t/mfg-finished-tapes.jpg') }}" alt="Packaged coils of jacquard woven elastic tapes" width="800" height="533" loading="lazy"></div><div class="tx"><span class="tagline">02 · Tapes &amp; Trims</span><h3>Tapes, Elastics &amp; Trims</h3><p>High-speed jacquard woven elastic bands, patterned tapes, threads and trims supporting garment makers with durable, color-fast components.</p></div></article>
+      <article class="offer rv d2"><div class="ph"><img src="{{ asset('assets/img/t/mfg-garment-floor.jpg') }}" alt="Industrial sewing stations on the garment production floor" width="800" height="533" loading="lazy"></div><div class="tx"><span class="tagline">03 · Garments</span><h3>Finished Garments</h3><p>Corporate uniforms, industrial workwear, commercial apparel and bespoke garments produced with modern JUKI sewing lines and rigorous finishing standards.</p></div></article>
     </div>
   </div>
 </section>
@@ -76,6 +85,14 @@
       <div class="point rv d1"><div class="ic">02</div><h3>Fabric Production</h3><p>Fabrics for garments and for commercial and industrial textiles.</p></div>
       <div class="point rv d2"><div class="ic">03</div><h3>Garment Manufacturing</h3><p>Uniforms, workwear, fashion apparel and custom garments.</p></div>
     </div>
+    <div class="journey-band rv">
+      <img src="{{ asset('assets/img/mfg-weaving-operators.jpg') }}" alt="Technicians operating automated tape weaving looms at RAD Best Manufacturing" width="1600" height="1067" loading="lazy">
+      <div class="tx on-dark">
+        <span class="eyebrow">Facility at Lege-Tafo</span>
+        <h3>30,000 m² of Integrated Textile Production.</h3>
+        <p>Combining modern machinery, skilled Ethiopian technicians, and structured quality assurance to build lasting capacity in domestic manufacturing.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -90,13 +107,13 @@
       <a href="{{ route('gallery') }}#manufacturing" class="btn btn-navy rv d2">More factory photos <span class="arr">→</span></a>
     </div>
     <div class="mosaic" data-lightbox>
-      <figure class="h2 rv"><img src="{{ asset('assets/img/t/mfg-ribbons-2.jpg') }}" alt="Stacked black elastic and woven tapes" width="533" height="800" data-full="{{ asset('assets/img/mfg-ribbons-2.jpg') }}" loading="lazy"><figcaption>Elastic bands &amp; tapes</figcaption></figure>
-      <figure class="w2 rv d1"><img src="{{ asset('assets/img/t/mfg-thread.jpg') }}" alt="Dyed thread spools" width="800" height="533" data-full="{{ asset('assets/img/mfg-thread.jpg') }}" loading="lazy"><figcaption>Dyed thread in every colour</figcaption></figure>
+      <figure class="h2 rv"><img src="{{ asset('assets/img/t/mfg-finished-tapes.jpg') }}" alt="Coils of packaged jacquard elastic tapes" width="800" height="533" data-full="{{ asset('assets/img/mfg-finished-tapes.jpg') }}" loading="lazy"><figcaption>Finished elastic bands &amp; tapes</figcaption></figure>
+      <figure class="w2 rv d1"><img src="{{ asset('assets/img/t/mfg-spinning-hall.jpg') }}" alt="Spacious spinning hall with automated machinery" width="800" height="533" data-full="{{ asset('assets/img/mfg-spinning-hall.jpg') }}" loading="lazy"><figcaption>Modern spinning hall</figcaption></figure>
       <figure class="h2 rv d2"><img src="{{ asset('assets/img/t/mfg-ribbons-3.jpg') }}" alt="Jacquard woven elastic tapes" width="533" height="800" data-full="{{ asset('assets/img/mfg-ribbons-3.jpg') }}" loading="lazy"><figcaption>Jacquard woven elastic</figcaption></figure>
-      <figure class="rv d1"><img src="{{ asset('assets/img/t/mfg-lace.jpg') }}" alt="Lace and trims" width="533" height="800" data-full="{{ asset('assets/img/mfg-lace.jpg') }}" loading="lazy"><figcaption>Lace &amp; trims</figcaption></figure>
-      <figure class="rv d2"><img src="{{ asset('assets/img/t/mfg-yarn-cones.jpg') }}" alt="Yarn cones on a creel" width="650" height="800" data-full="{{ asset('assets/img/mfg-yarn-cones.jpg') }}" loading="lazy"><figcaption>Yarn cones</figcaption></figure>
-      <figure class="w2 rv"><img src="{{ asset('assets/img/t/mfg-ribbons-1.jpg') }}" alt="Woven tapes in many patterns" width="533" height="800" data-full="{{ asset('assets/img/mfg-ribbons-1.jpg') }}" loading="lazy"><figcaption>Patterned woven tapes</figcaption></figure>
-      <figure class="w2 rv d1"><img src="{{ asset('assets/img/t/mfg-spinning.jpg') }}" alt="Spinning machines with rows of white yarn packages" width="533" height="800" data-full="{{ asset('assets/img/mfg-spinning.jpg') }}" loading="lazy"><figcaption>The spinning line</figcaption></figure>
+      <figure class="rv d1"><img src="{{ asset('assets/img/t/mfg-tape-inspection.jpg') }}" alt="Quality inspection of woven tape" width="800" height="533" data-full="{{ asset('assets/img/mfg-tape-inspection.jpg') }}" loading="lazy"><figcaption>Tape quality check</figcaption></figure>
+      <figure class="rv d2"><img src="{{ asset('assets/img/t/mfg-yarn-spindles.jpg') }}" alt="Precision yarn spindles in operation" width="800" height="533" data-full="{{ asset('assets/img/mfg-yarn-spindles.jpg') }}" loading="lazy"><figcaption>Automated yarn spindles</figcaption></figure>
+      <figure class="w2 rv"><img src="{{ asset('assets/img/t/mfg-garment-floor.jpg') }}" alt="Industrial sewing line on the garment floor" width="800" height="533" data-full="{{ asset('assets/img/mfg-garment-floor.jpg') }}" loading="lazy"><figcaption>Garment production floor</figcaption></figure>
+      <figure class="w2 rv d1"><img src="{{ asset('assets/img/t/mfg-facility-overview.jpg') }}" alt="Elevated view of the 30,000 m² textile manufacturing facility" width="800" height="533" data-full="{{ asset('assets/img/mfg-facility-overview.jpg') }}" loading="lazy"><figcaption>Lege-Tafo facility floor</figcaption></figure>
     </div>
   </div>
 </section>

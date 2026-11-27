@@ -10,6 +10,7 @@ import { initLightbox } from './components/lightbox';
 import { initTestimonialSliders } from './components/testimonial-slider';
 import { initMasonry } from './components/masonry';
 import { initNewsletter } from './components/newsletter';
+import { initHeroSlider } from './components/hero-slider';
 
 initNavigation();
 initReveal();
@@ -18,3 +19,4 @@ initLightbox();
 initTestimonialSliders();
 initMasonry();
 initNewsletter();
+initHeroSlider();

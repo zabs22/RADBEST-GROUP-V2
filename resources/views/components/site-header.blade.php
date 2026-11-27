@@ -21,7 +21,7 @@
         <a href="{{ route('home') }}#divisions" @class(['active' => $inDivision]) aria-haspopup="true">Divisions <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1.5 3.5L5 7l3.5-3.5"/></svg></a>
         <div class="dd"><div class="dd-in">
           <a href="{{ route('coffee') }}"><b>RAD Best Coffee</b><small>Specialty Ethiopian coffee export</small></a>
-          <a href="https://radbesttrading.com/" target="_blank" rel="noopener"><b>RAD Best Trading</b><small>Workspace &amp; interior solutions</small></a>
+          <a href="{{ route('trading') }}"><b>RAD Best Trading</b><small>Workspace &amp; interior solutions</small></a>
           <a href="{{ route('manufacturing') }}"><b>RAD Best Manufacturing</b><small>Dyed yarns, fabrics &amp; garments</small></a>
         </div></div>
       </div>
