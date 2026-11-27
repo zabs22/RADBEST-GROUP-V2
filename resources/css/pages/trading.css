@@ -2,14 +2,16 @@
    Trading page only  —  <body class="page-trading">  (resources/views/pages/trading.blade.php)
    ===================================================================== */
 
-/* ---------- "need something specific?" wide featured offer card ---------- */
+/* ---------- product cards aspect ratio & featured showcase ---------- */
+.page-trading .offer:not(.featured) .ph{aspect-ratio:4/3}
 .page-trading .offer.span2{grid-column:span 2}
+.page-trading .offer.span-all{grid-column:1 / -1}
 
 .page-trading .offer.featured{
   background:var(--navy);
   display:grid;
-  grid-template-columns:1.05fr 1fr;
-  min-height:320px;
+  grid-template-columns:1.15fr 1fr;
+  min-height:340px;
   overflow:hidden;
 }
 .page-trading .offer.featured .ph{

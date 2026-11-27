@@ -28,7 +28,7 @@ class SiteTest extends TestCase
             'about' => ['/about', 'page-about', 'Executive'],
             'coffee' => ['/coffee', 'page-coffee', 'Yirgacheffe Gedeb Halo Hartume'],
             'manufacturing' => ['/manufacturing', 'page-manufacturing', 'Threads, Tapes'],
-            'trading' => ['/trading', 'page-trading', 'Wacker silicone sealant'],
+            'trading' => ['/trading', 'page-trading', 'Wacker Sealant'],
             'gallery' => ['/gallery', 'page-gallery', 'Showing <b>49</b> photos'],
             'contact' => ['/contact', 'page-contact', 'Send us a message'],
         ];
@@ -122,7 +122,13 @@ class SiteTest extends TestCase
     {
         $this->get('/trading')
             ->assertOk()
-            ->assertSee('class="offer span2 featured rv d1"', false)
+            ->assertSee('trade-offer-furniture.jpg', false)
+            ->assertSee('trade-offer-lighting.jpg', false)
+            ->assertSee('trade-offer-blinds.jpg', false)
+            ->assertSee('trade-offer-carpet.jpg', false)
+            ->assertSee('trade-offer-sealant.jpg', false)
+            ->assertSee('trade-offer-facade.jpg', false)
+            ->assertSee('class="offer span-all featured rv d1"', false)
             ->assertSee('trade-conference-boardroom.jpg', false)
             ->assertSee('Explore our RAD Best Trading', false)
             ->assertSee('https://radbesttrading.com/', false);
