@@ -28,10 +28,19 @@
 <!-- INTRO -->
 <section id="about-mfg">
   <div class="wrap about-grid">
-    <div class="about-media rv">
-      <div class="big"><img src="{{ asset('assets/img/t/mfg-spinning-hall.jpg') }}" alt="Modern yarn spinning hall with automated machinery at Lege-Tafo" width="800" height="533" loading="lazy"></div>
-      <div class="small"><img src="{{ asset('assets/img/t/mfg-tape-inspection.jpg') }}" alt="Operator inspecting jacquard woven elastic tape" width="800" height="533" loading="lazy"></div>
-      <div class="badge-yr"><b>30,000</b><small>square meters of<br>production space</small></div>
+    <div class="about-media triad rv">
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/mfg-spinning-hall.jpg') }}" alt="Modern yarn spinning hall with automated machinery at Lege-Tafo" width="800" height="533" loading="lazy">
+        <span class="pill">Spinning Hall</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/mfg-tape-inspection.jpg') }}" alt="Operator inspecting jacquard woven elastic tape" width="800" height="533" loading="lazy">
+        <span class="pill">Quality Control</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/mfg-garment-floor.jpg') }}" alt="Industrial garment manufacturing stations" width="800" height="533" loading="lazy">
+        <span class="pill">Garment Floor</span>
+      </div>
     </div>
     <div class="prose">
       <span class="eyebrow rv">Integrated manufacturing</span>

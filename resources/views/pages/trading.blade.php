@@ -28,17 +28,26 @@
 <!-- INTRO -->
 <section id="about-trading">
   <div class="wrap about-grid">
-    <div class="about-media rv">
-      <div class="big"><img src="{{ asset('assets/img/t/trade-executive-curved.jpg') }}" alt="Contemporary executive desk in sunlit corner office" width="800" height="450" loading="lazy"></div>
-      <div class="small"><img src="{{ asset('assets/img/t/trade-lounge-swivel.jpg') }}" alt="Tan ergonomic leather swivel chairs with occasional table" width="800" height="450" loading="lazy"></div>
-      <div class="badge-yr"><b>7+</b><small>product lines for<br>the modern workplace</small></div>
+    <div class="about-media triad rv">
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/trade-executive-curved.jpg') }}" alt="Contemporary executive desk in sunlit corner office" width="800" height="450" loading="lazy">
+        <span class="pill">Executive Suites</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/trade-lounge-swivel.jpg') }}" alt="Tan ergonomic leather swivel chairs with occasional table" width="800" height="450" loading="lazy">
+        <span class="pill">Lounge Seating</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/trade-meeting-2.jpg') }}" alt="Boardroom conference table and leather chairs" width="800" height="454" loading="lazy">
+        <span class="pill">Boardroom Systems</span>
+      </div>
     </div>
     <div class="prose">
       <span class="eyebrow rv">Our approach</span>
       <h2 class="rv d1">Complete Workplaces, <span class="serif">Sourced and Installed.</span></h2>
       <p class="lead rv d2">Through RAD Best Trading, we supply workspace and interior solutions that combine functionality, durability and contemporary design for commercial, institutional and corporate environments across Ethiopia.</p>
       <p class="rv d2">Our product portfolio includes office furniture, architectural glass systems, lighting solutions, façade cladding, window blinds, office carpets and professional installation materials sourced from trusted manufacturers. By combining quality products with technical support and installation services, we provide clients with complete workplace solutions tailored to their operational requirements.</p>
-      <div class="chips rv d3"><span>Office furniture</span><span>Architectural glass</span><span>LED lighting</span><span>Façade cladding</span><span>Window blinds</span><span>Office Carpets</span><span>Sealants</span></div>
+      <div class="chips rv d3"><span>Office furniture</span><span>FSL lighting</span><span>Window blinds</span><span>Carpet tiles</span><span>Wacker sealant</span><span>Facade systems</span></div>
     </div>
   </div>
 </section>
@@ -54,14 +63,55 @@
       <p class="lead rv d2">Each product is selected for functionality, durability and long-term performance, and meets industry standards for safety, quality and contemporary design.</p>
     </div>
     <div class="offer-grid">
-      <article class="offer rv"><div class="ph"><img src="{{ asset('assets/img/t/trade-executive-modern.jpg') }}" alt="Luxury executive office desk in contemporary suite" width="800" height="450" loading="lazy"></div><div class="tx"><span class="tagline">01 · Furniture</span><h3>Luxury Office Furniture</h3><p>Executive offices, modular workstations, ergonomic seating, meeting tables, filing and storage systems, and reception furniture designed for modern working environments.</p></div></article>
-      <article class="offer rv d1"><div class="ph"><img src="{{ asset('assets/img/t/trade-glass.jpg') }}" alt="Glass partitions in an office interior" width="684" height="521" loading="lazy"></div><div class="tx"><span class="tagline">02 · Glass</span><h3>Glass &amp; Glass Accessories</h3><p>Architectural façade glass and glass accessories for office buildings, commercial developments and interior applications, meeting industry standards for safety and quality.</p></div></article>
-      <article class="offer rv d2"><div class="ph"><img src="{{ asset('assets/img/t/trade-ring-chandelier.jpg') }}" alt="FSL architectural circular LED chandelier" width="800" height="798" loading="lazy"></div><div class="tx"><span class="tagline">03 · Lighting</span><h3>FSL LED Lighting</h3><p>As an authorised FSL agent, we supply certified, energy-efficient lighting for offices, retail spaces and hospitality facilities, promoting energy efficiency and long service life.</p></div></article>
-      <article class="offer rv"><div class="ph"><img src="{{ asset('assets/img/t/trade-blinds.jpg') }}" alt="Executive desk and chairs with window blinds" width="800" height="443" loading="lazy"></div><div class="tx"><span class="tagline">04 · Blinds</span><h3>Window Blind Systems</h3><p>Roller blinds and dual-layer day-and-night blinds that provide flexible light control, privacy and visual appeal for contemporary offices.</p></div></article>
-      <article class="offer rv d1"><div class="ph"><img src="{{ asset('assets/img/t/trade-cladding.jpg') }}" alt="Timber-look exterior cladding on a building corner" width="800" height="618" loading="lazy"></div><div class="tx"><span class="tagline">05 · Façade</span><h3>Exterior Façade Cladding</h3><p>Façade systems that enhance both the appearance and performance of commercial buildings, improving exterior durability and modern architectural aesthetics.</p></div></article>
-      <article class="offer rv d2"><div class="ph"><img src="{{ asset('assets/img/t/trade-carpet-tiles.jpg') }}" alt="Commercial modular carpet tiles in arranged colours" width="647" height="800" loading="lazy"></div><div class="tx"><span class="tagline">06 · Flooring</span><h3>Office Carpets</h3><p>Carpets designed for commercial environments, offering durability, ease of maintenance and long-term acoustic performance in high-traffic areas.</p></div></article>
-      <article class="offer rv"><div class="ph"><img src="{{ asset('assets/img/t/trade-sealant.jpg') }}" alt="Applying silicone sealant to a window frame" width="800" height="620" loading="lazy"></div><div class="tx"><span class="tagline">07 · Finishing</span><h3>Wacker Silicone Sealant</h3><p>Wacker silicone sealants for glazing, façade installation and interior finishing, manufactured to international quality standards for demanding projects.</p></div></article>
-      <article class="offer span2 featured rv d1">
+      <article class="offer rv">
+        <div class="ph"><img src="{{ asset('assets/img/t/trade-offer-furniture.jpg') }}" alt="Ergonomic tan leather executive chair and modern office desk" width="800" height="1200" loading="lazy" style="object-position:center 42%"></div>
+        <div class="tx">
+          <span class="tagline">01 · Furniture</span>
+          <h3>Office Furniture</h3>
+          <p>Ergonomic seating, executive desks and storage systems built for everyday comfort at work, along with custom-fitted pieces tailored to your floor plan.</p>
+        </div>
+      </article>
+      <article class="offer rv d1">
+        <div class="ph"><img src="{{ asset('assets/img/t/trade-offer-lighting.jpg') }}" alt="FSL matte black architectural track spotlight bar" width="800" height="800" loading="lazy" style="object-position:center 28%"></div>
+        <div class="tx">
+          <span class="tagline">02 · Lighting</span>
+          <h3>FSL Lighting</h3>
+          <p>As the exclusive distributor in Ethiopia for FSL (established in 1958), we supply indoor, commercial, industrial, outdoor and smart LED lighting backed by manufacturer warranties.</p>
+        </div>
+      </article>
+      <article class="offer rv d2">
+        <div class="ph"><img src="{{ asset('assets/img/t/trade-offer-blinds.jpg') }}" alt="Modern grey fabric roller window blind assembly" width="800" height="1156" loading="lazy" style="object-position:center 35%"></div>
+        <div class="tx">
+          <span class="tagline">03 · Blinds</span>
+          <h3>Window Blinds</h3>
+          <p>Made-to-size roller, zebra and venetian blinds that soften daylight, add privacy when needed and finish commercial windows cleanly.</p>
+        </div>
+      </article>
+      <article class="offer rv">
+        <div class="ph"><img src="{{ asset('assets/img/t/trade-offer-carpet.jpg') }}" alt="Stacked 500x500 mm modular commercial carpet tiles" width="750" height="917" loading="lazy"></div>
+        <div class="tx">
+          <span class="tagline">04 · Flooring</span>
+          <h3>Carpet Tiles</h3>
+          <p>Precision-cut 500 × 500 mm modular carpet tiles installed individually on-site — quiet underfoot, hard-wearing and easy to swap out piece by piece if a spot is ever stained.</p>
+        </div>
+      </article>
+      <article class="offer rv d1">
+        <div class="ph"><img src="{{ asset('assets/img/t/trade-offer-sealant.jpg') }}" alt="WACKER GP General Purpose silicone sealant cartridge" width="800" height="1067" loading="lazy" style="object-position:center 58%"></div>
+        <div class="tx">
+          <span class="tagline">05 · Sealants</span>
+          <h3>Wacker Sealant</h3>
+          <p>Genuine German-made WACKER silicone and polymer sealants from Ethiopia's official exclusive distributor — built for structural glazing, sanitary joints and demanding site work.</p>
+        </div>
+      </article>
+      <article class="offer rv d2">
+        <div class="ph"><img src="{{ asset('assets/img/t/trade-offer-facade.jpg') }}" alt="Glass and aluminium commercial curtain wall facade" width="800" height="600" loading="lazy"></div>
+        <div class="tx">
+          <span class="tagline">06 · Facade</span>
+          <h3>Facade Systems</h3>
+          <p>Complete aluminium and glass solutions from exterior to interior — curtain walls, shopfronts, doors, windows and frameless office partitions for commercial builds.</p>
+        </div>
+      </article>
+      <article class="offer span-all featured rv d1">
         <div class="ph">
           <img src="{{ asset('assets/img/trade-conference-boardroom.jpg') }}" alt="Executive boardroom suite from RAD Best Trading" width="800" height="454" loading="lazy">
         </div>

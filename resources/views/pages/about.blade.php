@@ -24,18 +24,25 @@
 <!-- STORY -->
 <section id="story">
   <div class="wrap about-grid">
-    <div class="about-media rv">
-      <div class="big"><img src="{{ asset('assets/img/t/coffee-team-bed.jpg') }}" alt="RAD Best team member turning coffee cherries on a drying bed" width="600" height="800" loading="lazy"></div>
-      <div class="small"><img src="{{ asset('assets/img/t/trade-lounge.jpg') }}" alt="Leather lounge seating from RAD Best Trading" width="800" height="450" loading="lazy"></div>
-      <div class="small s2"><img src="{{ asset('assets/img/t/mfg-thread.jpg') }}" alt="Spools of dyed thread from RAD Best Manufacturing" width="800" height="533" loading="lazy"></div>
+    <div class="about-media triad rv">
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/coffee-team-bed.jpg') }}" alt="RAD Best team member turning coffee cherries on a drying bed" width="600" height="800" loading="lazy">
+        <span class="pill">Coffee Export</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/mfg-thread.jpg') }}" alt="Spools of dyed thread from RAD Best Manufacturing" width="800" height="533" loading="lazy">
+        <span class="pill">Manufacturing</span>
+      </div>
+      <div class="tile">
+        <img src="{{ asset('assets/img/t/trade-lounge.jpg') }}" alt="Leather lounge seating from RAD Best Trading" width="800" height="450" loading="lazy">
+        <span class="pill">Trading</span>
+      </div>
       <div class="badge-yr"><b>2021</b><small>our founding year<br>in Addis Ababa</small></div>
     </div>
     <div class="prose">
       <span class="eyebrow rv">Our story</span>
       <h2 class="rv d1">Ethiopia's Strengths, <span class="serif">on the World Stage.</span></h2>
-      <p class="lead rv d2">Ethiopia is a country of extraordinary resources, ancient coffee forests, a growing industrial base, and a generation of entrepreneurs determined to put it on the world map.</p>
-      <p class="rv d2">Guided by a commitment to quality, integrity and long-term value creation, RAD Best Business Group has built a reputation for delivering products and services that meet the evolving needs of domestic and international markets.</p>
-      <p class="rv d3">By combining Ethiopia's agricultural strengths with growing industrial capabilities, RAD Best contributes to the country's economic development while creating reliable partnerships with customers, suppliers and stakeholders. Through its diversified business model, the Group continues to expand its presence across sectors that play an important role in Ethiopia's growth.</p>
+      <p class="lead rv d2">Founded in 2021 and headquartered at Garad City Mall in Addis Ababa, RAD Best Business Group is a diversified Ethiopian group spanning specialty coffee export, textile manufacturing and workspace solutions. What connects every business is simple: we hold each product, partner and shipment to the same high standard.</p>
     </div>
   </div>
 </section>
@@ -55,34 +62,20 @@
       <div class="fact rv d1"><b>RAD Best Coffee</b><span>Connecting global buyers with premium Ethiopian specialty coffees.</span></div>
       <div class="fact rv d2"><b>RAD Best Trading</b><span>Modern workspace, architectural and interior solutions.</span></div>
       <div class="fact rv d3"><b>RAD Best Manufacturing</b><span>High-quality dyed yarns, textile products and garments.</span></div>
-      <div class="about-photo rv d3"><img src="{{ asset('assets/img/t/coffee-team-workers.jpg') }}" alt="RAD Best team and workers at the coffee drying beds" width="800" height="450" loading="lazy"></div>
-    </div>
-  </div>
-</section>
-
-<!-- HOW THE GROUP FITS TOGETHER -->
-<section id="together">
-  <div class="wrap">
-    <div class="journey-head">
-      <div>
-        <span class="eyebrow rv">How the group fits together</span>
-        <h2 class="rv d1">Complementary Businesses, <span class="serif">Shared Expertise.</span></h2>
+      <div class="sector-trio rv d3">
+        <div class="trio-item">
+          <img src="{{ asset('assets/img/t/coffee-team-workers.jpg') }}" alt="RAD Best Coffee team at the highland drying beds" width="800" height="450" loading="lazy">
+          <span class="pill">Coffee</span>
+        </div>
+        <div class="trio-item">
+          <img src="{{ asset('assets/img/t/mfg-weaving-operators.jpg') }}" alt="RAD Best Manufacturing textile production facility" width="800" height="533" loading="lazy">
+          <span class="pill">Manufacturing</span>
+        </div>
+        <div class="trio-item">
+          <img src="{{ asset('assets/img/t/trade-executive-suite.jpg') }}" alt="RAD Best Trading workspace showroom" width="800" height="452" loading="lazy">
+          <span class="pill">Trading</span>
+        </div>
       </div>
-      <p class="lead rv d2">Our coffee export business connects Ethiopian producers with international markets. Our manufacturing division supports Ethiopia's growing textile sector, and our trading division supplies modern workspace solutions across the country, all under the same principles of professionalism, consistency and customer focus.</p>
-    </div>
-    <div class="steps three">
-      <a class="step rv" href="{{ route('coffee') }}">
-        <div class="ph"><img src="{{ asset('assets/img/t/coffee-cherries-close.jpg') }}" alt="Hands selecting ripe coffee cherries" width="600" height="800" loading="lazy"></div>
-        <div class="tx"><h3>Coffee Export</h3><p>Bringing Ethiopia's finest coffee to the world.</p></div>
-      </a>
-      <a class="step rv d1" href="{{ route('trading') }}">
-        <div class="ph"><img src="{{ asset('assets/img/t/trade-armchairs.jpg') }}" alt="Two leather armchairs in a modern office lounge" width="800" height="450" loading="lazy"></div>
-        <div class="tx"><h3>Trading</h3><p>Where design meets comfort.</p></div>
-      </a>
-      <a class="step rv d2" href="{{ route('manufacturing') }}">
-        <div class="ph"><img src="{{ asset('assets/img/t/mfg-thread.jpg') }}" alt="Spools of dyed thread in many colours" width="800" height="533" loading="lazy"></div>
-        <div class="tx"><h3>Manufacturing</h3><p>Ethiopia's texture, future built today.</p></div>
-      </a>
     </div>
   </div>
 </section>

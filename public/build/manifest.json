@@ -16,7 +16,7 @@
     "src": "public/assets/img/trade-executive-suite.jpg"
   },
   "resources/css/app.css": {
-    "file": "assets/app-ClbiPjA9.css",
+    "file": "assets/app-U2_5jDNZ.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -25,7 +25,7 @@
     ]
   },
   "resources/css/pages/about.css": {
-    "file": "assets/about-CjCTGyGp.css",
+    "file": "assets/about-VOv24zjf.css",
     "src": "resources/css/pages/about.css",
     "isEntry": true,
     "name": "about",
@@ -61,7 +61,7 @@
     ]
   },
   "resources/css/pages/home.css": {
-    "file": "assets/home-cfZU9tAJ.css",
+    "file": "assets/home-DzciDLQo.css",
     "src": "resources/css/pages/home.css",
     "isEntry": true,
     "name": "home",
@@ -79,7 +79,7 @@
     ]
   },
   "resources/css/pages/trading.css": {
-    "file": "assets/trading-CAUN7n5U.css",
+    "file": "assets/trading-UvXgwziN.css",
     "src": "resources/css/pages/trading.css",
     "isEntry": true,
     "name": "trading",

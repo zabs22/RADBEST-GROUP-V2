@@ -28,7 +28,7 @@ class SiteTest extends TestCase
             'about' => ['/about', 'page-about', 'Executive'],
             'coffee' => ['/coffee', 'page-coffee', 'Yirgacheffe Gedeb Halo Hartume'],
             'manufacturing' => ['/manufacturing', 'page-manufacturing', 'Threads, Tapes'],
-            'trading' => ['/trading', 'page-trading', 'Wacker silicone sealant'],
+            'trading' => ['/trading', 'page-trading', 'Wacker Sealant'],
             'gallery' => ['/gallery', 'page-gallery', 'Showing <b>49</b> photos'],
             'contact' => ['/contact', 'page-contact', 'Send us a message'],
         ];
@@ -92,14 +92,43 @@ class SiteTest extends TestCase
             ->assertSee('class="about-media triad rv"', false)
             ->assertSee('mfg-facility-overview.jpg', false)
             ->assertSee('coffee-cherries-hands.jpg', false)
-            ->assertSee('trade-executive-curved.jpg', false);
+            ->assertSee('trade-executive-curved.jpg', false)
+            ->assertSee('One standard across three sectors', false)
+            ->assertSee('Group capability', false)
+            ->assertDontSee('Built for <span class="serif">What\'s Next.</span>', false);
+    }
+
+    public function test_about_page_uses_triad_media_and_updated_sections(): void
+    {
+        $this->get('/about')
+            ->assertOk()
+            ->assertSee('class="about-media triad rv"', false)
+            ->assertSee('Founded in 2021 and headquartered at Garad City Mall in Addis Ababa', false)
+            ->assertSee('class="sector-trio rv d3"', false)
+            ->assertDontSee('id="together"', false);
+    }
+
+    public function test_sector_pages_use_triad_media_grids(): void
+    {
+        foreach (['/coffee', '/manufacturing', '/trading'] as $uri) {
+            $this->get($uri)
+                ->assertOk()
+                ->assertSee('class="about-media triad rv"', false)
+                ->assertDontSee('class="badge-yr"', false);
+        }
     }
 
     public function test_trading_page_has_featured_offer_card(): void
     {
         $this->get('/trading')
             ->assertOk()
-            ->assertSee('class="offer span2 featured rv d1"', false)
+            ->assertSee('trade-offer-furniture.jpg', false)
+            ->assertSee('trade-offer-lighting.jpg', false)
+            ->assertSee('trade-offer-blinds.jpg', false)
+            ->assertSee('trade-offer-carpet.jpg', false)
+            ->assertSee('trade-offer-sealant.jpg', false)
+            ->assertSee('trade-offer-facade.jpg', false)
+            ->assertSee('class="offer span-all featured rv d1"', false)
             ->assertSee('trade-conference-boardroom.jpg', false)
             ->assertSee('Explore our RAD Best Trading', false)
             ->assertSee('https://radbesttrading.com/', false);
