@@ -10,7 +10,7 @@ use Illuminate\Http\Request;
 class NewsletterController extends Controller
 {
     /**
-     * POST /newsletter — footer "Subscribe" form on every page.
+     * POST /newsletter - footer "Subscribe" form on every page.
      * Subscribing twice with the same address is not an error.
      */
     public function store(Request $request): JsonResponse|RedirectResponse

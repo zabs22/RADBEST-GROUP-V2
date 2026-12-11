@@ -6,7 +6,7 @@ use Illuminate\View\View;
 
 class HomeController extends Controller
 {
-    /** GET / — formerly rad.html */
+    /** GET / - formerly rad.html */
     public function index(): View
     {
         return view('pages.home');

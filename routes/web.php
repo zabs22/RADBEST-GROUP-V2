@@ -38,7 +38,7 @@ Route::post('/newsletter', [NewsletterController::class, 'store'])
 
 /*
 |--------------------------------------------------------------------------
-| Legacy URLs from the static HTML site — 301 to the new clean URLs so
+| Legacy URLs from the static HTML site - 301 to the new clean URLs so
 | bookmarks, search results and external links keep working.
 |--------------------------------------------------------------------------
 */

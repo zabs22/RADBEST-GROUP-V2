@@ -5,7 +5,7 @@
       <div>
         <div class="f-logo"><img src="{{ asset('assets/img/logo/radbest-logo-white.png') }}" alt="RAD Best Business Group" onerror="this.parentNode.classList.add('noimg');this.remove()"><div class="txt">RAD Best<span class="tm">™</span> Business Group</div></div>
         <p>With an unwavering commitment to quality and reliability, we strive to set new standards of excellence across every industry we serve.</p>
-        {{-- POST /newsletter — resources/js/components/newsletter.js submits it without a reload --}}
+        {{-- POST /newsletter - resources/js/components/newsletter.js submits it without a reload --}}
         <form class="news" action="{{ route('newsletter.store') }}" method="POST">@csrf<input type="email" name="email" placeholder="Your email" aria-label="Email" required autocomplete="email"><button>{{ session('newsletter_status', 'Subscribe') }}</button></form>
         <div class="socials" aria-label="Social media">
           <a href="https://www.facebook.com/share/1A5xgWtS7w/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.7V14h2.7v8z"/></svg></a>

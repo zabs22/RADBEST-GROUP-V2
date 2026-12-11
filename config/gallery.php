@@ -4,7 +4,7 @@
 |--------------------------------------------------------------------------
 | Gallery page photos (in display order)
 |--------------------------------------------------------------------------
-| file    : name inside public/assets/img/ — the thumbnail is served from
+| file    : name inside public/assets/img/ - the thumbnail is served from
 |           assets/img/t/{file}, the lightbox loads assets/img/{file}
 | cat     : filter category (coffee | trading | manufacturing)
 | label   : badge shown on the tile

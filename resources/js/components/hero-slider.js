@@ -1,5 +1,5 @@
 /* =====================================================================
-   Home hero — 3D luxury sector showcase (resources/js/components/hero-slider.js)
+   Home hero - 3D luxury sector showcase (resources/js/components/hero-slider.js)
    Markup: resources/views/pages/home.blade.php (.hero-lux)
 
    - Copy slides, backgrounds, ghost numerals and tabs all follow one index.
@@ -110,7 +110,7 @@ export function initHeroSlider() {
         if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1, -1); }
     });
 
-    // Pause while the visitor is reading or looking at the cards — not for the
+    // Pause while the visitor is reading or looking at the cards - not for the
     // whole full-screen hero, or the slider would never move on a desktop.
     root.querySelectorAll('.hl-copy, .hl-stage').forEach((area) => {
         area.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hold('hover'); });

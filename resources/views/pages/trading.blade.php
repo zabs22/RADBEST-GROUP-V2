@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'RAD Best Trading — Workspace & Interior Solutions')
+@section('title', 'RAD Best Trading | Workspace & Interior Solutions')
 @section('description', 'RAD Best Trading supplies office furniture, architectural glass, FSL LED lighting, window blinds, carpets and façade systems, with installation and after-sales support across Ethiopia.')
 @section('body_class', 'page-trading')
 
@@ -92,7 +92,7 @@
         <div class="tx">
           <span class="tagline">04 · Flooring</span>
           <h3>Carpet Tiles</h3>
-          <p>Precision-cut 500 × 500 mm modular carpet tiles installed individually on-site — quiet underfoot, hard-wearing and easy to swap out piece by piece if a spot is ever stained.</p>
+          <p>Precision-cut 500 × 500 mm modular carpet tiles installed individually on-site. Quiet underfoot, hard-wearing and easy to swap out piece by piece if a spot is ever stained.</p>
         </div>
       </article>
       <article class="offer rv d1">
@@ -100,7 +100,7 @@
         <div class="tx">
           <span class="tagline">05 · Sealants</span>
           <h3>Wacker Sealant</h3>
-          <p>Genuine German-made WACKER silicone and polymer sealants from Ethiopia's official exclusive distributor — built for structural glazing, sanitary joints and demanding site work.</p>
+          <p>Genuine German-made WACKER silicone and polymer sealants from Ethiopia's official exclusive distributor, built for structural glazing, sanitary joints and demanding site work.</p>
         </div>
       </article>
       <article class="offer rv d2">
@@ -108,7 +108,7 @@
         <div class="tx">
           <span class="tagline">06 · Facade</span>
           <h3>Facade Systems</h3>
-          <p>Complete aluminium and glass solutions from exterior to interior — curtain walls, shopfronts, doors, windows and frameless office partitions for commercial builds.</p>
+          <p>Complete aluminium and glass solutions from exterior to interior: curtain walls, shopfronts, doors, windows and frameless office partitions for commercial builds.</p>
         </div>
       </article>
       <article class="offer span-all featured rv d1">

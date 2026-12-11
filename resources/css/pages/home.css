@@ -1,9 +1,9 @@
 /* =====================================================================
-   Home page only  —  <body class="page-home">  (resources/views/pages/home.blade.php)
+   Home page only - <body class="page-home">  (resources/views/pages/home.blade.php)
    ===================================================================== */
 
 /* =====================================================================
-   HERO — 3D luxury sector showcase  (.hero-lux)
+   HERO - 3D luxury sector showcase  (.hero-lux)
    --mx / --my (-.5 … .5) are written by hero-slider.js from the pointer.
    ===================================================================== */
 .page-home .hero-lux{
@@ -190,7 +190,7 @@
 .page-home .pillar p{color:var(--slate);font-size:.96rem}
 
 /* =====================================================================
-   WHO WE ARE — expanding sector panels (.who-lux)
+   WHO WE ARE - expanding sector panels (.who-lux)
    One panel is open; hovering/focusing another opens it instead.
    ===================================================================== */
 .page-home .who-lux{--gold:#C9A86A;--gold-l:#E4CFA0}
@@ -305,7 +305,7 @@
 .page-home .card:hover .more .arr{transform:rotate(-45deg)}
 
 /* ---------- group capability band ---------- */
-/* cinematic band: 18s loop — each photo is on screen for a third of it */
+/* cinematic band: 18s loop - each photo is on screen for a third of it */
 .page-home .gc-band{--gold-l:#E4CFA0;--loop:18s;position:relative;overflow:hidden;isolation:isolate;min-height:580px;border-radius:30px;background:#0b1f28;
   display:flex;align-items:center;padding:48px;box-shadow:0 50px 100px -50px rgba(18,53,67,.8)}
 .page-home .gc-bgs{position:absolute;inset:0;z-index:-2}
@@ -376,7 +376,7 @@
 
 /* ---------- facts band ---------- */
 .page-home .people{background:var(--stone)}
-/* was inline style — four columns at every width, as in the original */
+/* was inline style - four columns at every width, as in the original */
 .page-home .people .facts{grid-template-columns:repeat(4,1fr);margin-top:0}
 
 /* ---------- animated numbers ---------- */
@@ -386,7 +386,7 @@
 .page-home .num-grid b{display:block;font-size:clamp(2.6rem,5vw,4.2rem);font-weight:700;letter-spacing:-.04em;line-height:1;color:var(--white)}
 .page-home .num-grid b i{font-style:normal;color:var(--sky)}
 .page-home .num-grid div>span{display:block;margin-top:12px;color:rgba(255,255,255,.62);font-size:.92rem;max-width:22ch}
-/* was inline style — three columns at every width, as in the original */
+/* was inline style - three columns at every width, as in the original */
 .page-home .numbers .num-grid{grid-template-columns:repeat(3,1fr)}
 
 /* ---------- gallery preview ---------- */

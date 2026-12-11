@@ -1,7 +1,7 @@
 /* =====================================================================
-   RAD Best Business Group — global stylesheet (loaded on every page)
+   RAD Best Business Group - global stylesheet (loaded on every page)
 
-   Layer order is intentional — do not reorder without checking the notes
+   Layer order is intentional - do not reorder without checking the notes
    inside each file:
      1. base        tokens, reset, document, typography
      2. buttons     (before animations: .rv must override .btn's transition)

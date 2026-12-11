@@ -1,5 +1,5 @@
 /* =====================================================================
-   Hero — full-height home hero (.hero) and inner-page hero (.hero.page,
+   Hero - full-height home hero (.hero) and inner-page hero (.hero.page,
    resources/views/components/page-hero.blade.php)
    ===================================================================== */
 .hero{position:relative;margin:-78px 0 0;min-height:100vh;min-height:100svh;color:var(--white);display:flex;align-items:flex-end;overflow:hidden;background:var(--navy)}

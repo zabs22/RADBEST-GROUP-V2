@@ -1,6 +1,6 @@
 /* =====================================================================
    Shared card families
-   NOTE: must be imported AFTER components/cta.css — the About page's
+   NOTE: must be imported AFTER components/cta.css - the About page's
    ".point.cta" card relies on .point's padding overriding .cta's.
    ===================================================================== */
 

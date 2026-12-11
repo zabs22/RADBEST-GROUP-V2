@@ -1,4 +1,4 @@
-/* Typography — fonts are loaded from Google Fonts in layouts/app.blade.php
+/* Typography - fonts are loaded from Google Fonts in layouts/app.blade.php
    (Manrope 300–800, Fraunces italic 300/400) */
 .serif{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;letter-spacing:-.01em}
 

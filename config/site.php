@@ -15,7 +15,7 @@ return [
     // Where contact-form enquiries are emailed (see App\Mail\ContactMessageReceived).
     'contact_recipient' => env('CONTACT_RECIPIENT', 'info@radbesttrading.com'),
 
-    // Client logo marquee — public/assets/img/clients/{file}
+    // Client logo marquee - public/assets/img/clients/{file}
     'clients' => [
         ['file' => 'eeig.png', 'name' => 'EEIG Construction'],
         ['file' => 'royal-coffee.png', 'name' => 'Royal Coffee Roasters'],
@@ -34,7 +34,7 @@ return [
         ['file' => 'romina.png', 'name' => 'Romina'],
     ],
 
-    // Testimonial slider — referenced by key from the page views.
+    // Testimonial slider - referenced by key from the page views.
     'testimonials' => [
         'royal-coffee' => [
             'logo' => 'royal-coffee.png',

@@ -1,6 +1,6 @@
 ﻿/* =====================================================================
-   Gallery page only  â€”  <body class="page-gallery">  (resources/views/pages/gallery.blade.php)
-   Masonry row spans: components/masonry.js Â· lightbox: components/lightbox.js
+   Gallery page only - <body class="page-gallery">  (resources/views/pages/gallery.blade.php)
+   Masonry row spans: components/masonry.js · lightbox: components/lightbox.js
    Ring spin, filter indicator, tile tilt: resources/js/pages/gallery.js
    ===================================================================== */
 .page-gallery{--gold:#E4CFA0;--gold-d:#C9A86A;--deep:#0B1F28}
@@ -8,7 +8,7 @@
 .page-gallery .gv-text h2 .serif{background:linear-gradient(100deg,#F3E4BE 0%,var(--gold) 45%,var(--sky) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* =====================================================================
-   HERO â€” 3D carousel ring
+   HERO - 3D carousel ring
    ===================================================================== */
 .page-gallery .gal-hero{align-items:center;min-height:100vh;min-height:100svh;
   background:radial-gradient(110% 90% at 78% 48%,#17465a 0%,var(--navy) 36%,var(--deep) 82%)}
@@ -59,7 +59,7 @@
 .page-gallery .gh-hint::after{transform:scaleX(-1)}
 
 /* =====================================================================
-   CHAPTERS â€” fanned decks
+   CHAPTERS - fanned decks
    ===================================================================== */
 .page-gallery .gal-chapters{padding:120px 0 30px;background:var(--paper)}
 .page-gallery .gc-head{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:58px}
@@ -91,7 +91,7 @@
 .page-gallery .gc-card:hover .gc-meta i{background:var(--gold);color:var(--navy);transform:rotate(-45deg)}
 
 /* =====================================================================
-   COLLECTION â€” sticky glass filter + numbered masonry
+   COLLECTION - sticky glass filter + numbered masonry
    ===================================================================== */
 .page-gallery .gal-photos{padding:90px 0 110px;background:var(--paper)}
 .page-gallery .gp-head{display:flex;justify-content:center;text-align:center;margin-bottom:26px}
@@ -151,7 +151,7 @@
 .page-gallery .gal-grid figure:hover .gp-zoom{opacity:1;transform:none}
 
 /* =====================================================================
-   VISIT â€” closing invitation
+   VISIT - closing invitation
    ===================================================================== */
 .page-gallery .gal-visit{padding:10px 0 120px;background:var(--paper)}
 .page-gallery .gv-box{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center;padding:72px;border-radius:34px;overflow:hidden;isolation:isolate;

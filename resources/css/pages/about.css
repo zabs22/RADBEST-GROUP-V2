@@ -1,9 +1,9 @@
 /* =====================================================================
-   About page only  —  <body class="page-about">  (resources/views/pages/about.blade.php)
+   About page only - <body class="page-about">  (resources/views/pages/about.blade.php)
    ===================================================================== */
 
 /* =====================================================================
-   HERO — living gallery wall (.about-hero)
+   HERO - living gallery wall (.about-hero)
    Three tilted columns of gallery photos scrolling in opposite directions.
    ===================================================================== */
 .page-about .about-hero{--gold:#E4CFA0;--deep:#0B1F28;--gap:18px;min-height:100vh;min-height:100svh;background:var(--deep);isolation:isolate}
@@ -53,7 +53,7 @@
 .page-about .about-hero .hero-stats b{color:var(--white)}
 
 /* =====================================================================
-   OUR STORY — fanned arched windows (.story-lux)
+   OUR STORY - fanned arched windows (.story-lux)
    Each arch is placed by --x / --y / --r; the fan opens when reveal.js
    adds .in, widens on hover, and the hovered arch lifts forward.
    ===================================================================== */
@@ -146,7 +146,7 @@
 
 /* ---------- vision / mission ---------- */
 .page-about .div-head{margin-bottom:0}
-/* Vision & Mission — horizon arc, compass, photo-backed cards (.vm-lux) */
+/* Vision & Mission - horizon arc, compass, photo-backed cards (.vm-lux) */
 .page-about .vm-lux{--gold-l:#E4CFA0;position:relative;overflow:hidden;isolation:isolate;padding-bottom:150px}
 .page-about .vm-horizon{position:absolute;left:0;right:0;bottom:0;width:100%;height:320px;z-index:-1;pointer-events:none}
 .page-about .vm-sun{filter:drop-shadow(0 0 8px rgba(228,207,160,.95)) drop-shadow(0 0 22px rgba(228,207,160,.6))}

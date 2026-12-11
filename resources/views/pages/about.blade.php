@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'About Us — RAD Best Business Group')
+@section('title', 'About Us | RAD Best Business Group')
 @section('description', 'About RAD Best Business Group: founded in 2021 in Addis Ababa, a diversified Ethiopian group in specialty coffee export, textile manufacturing and workspace solutions.')
 @section('body_class', 'page-about')
 
@@ -10,7 +10,7 @@
 
 @section('content')
 
-<!-- HERO — living gallery wall. Photos come from config/gallery.php via PageController::galleryWall().
+<!-- HERO - living gallery wall. Photos come from config/gallery.php via PageController::galleryWall().
      Each column's photos are rendered twice so the scroll loops seamlessly. -->
 <header class="hero page about-hero" id="top">
   <div class="ah-wall" aria-hidden="true">

@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'RAD Best Business Group')
-@section('description', 'RAD Best Business Group — specialty Ethiopian coffee export, textile manufacturing, and workspace & interior solutions. From Ethiopia to the world.')
+@section('description', 'RAD Best Business Group: specialty Ethiopian coffee export, textile manufacturing, and workspace & interior solutions. From Ethiopia to the world.')
 @section('body_class', 'page-home')
 
 @push('styles')
@@ -10,7 +10,7 @@
 
 @section('content')
 
-<!-- HERO — 3D luxury sector showcase. Order: Manufacturing → Coffee → Trading.
+<!-- HERO - 3D luxury sector showcase. Order: Manufacturing → Coffee → Trading.
      Behaviour: resources/js/components/hero-slider.js · Styles: resources/css/pages/home.css -->
 <header class="hero hero-lux" id="top" data-hero-slider tabindex="0" aria-roledescription="carousel" aria-label="RAD Best Business Group core sectors">
 

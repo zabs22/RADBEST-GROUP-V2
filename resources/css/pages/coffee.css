@@ -1,5 +1,5 @@
 /* =====================================================================
-   Coffee page only  —  <body class="page-coffee">  (resources/views/pages/coffee.blade.php)
+   Coffee page only - <body class="page-coffee">  (resources/views/pages/coffee.blade.php)
    ===================================================================== */
 
 /* ---------- intro tick list ---------- */
@@ -13,7 +13,7 @@
 .page-coffee .promise .journey-band img{object-position:right center}
 
 /* =====================================================================
-   ORIGINS (.og) — data from config/coffee.php, switching in js/pages/coffee.js
+   ORIGINS (.og) - data from config/coffee.php, switching in js/pages/coffee.js
    selector cards → banner + key facts → story / cup profile → featured lots
    ===================================================================== */
 .page-coffee .og{--gold:#C9A86A;--gold-l:#E4CFA0;--deep:#0b1f28}

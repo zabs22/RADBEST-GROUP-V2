@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Contact Us — RAD Best Business Group')
+@section('title', 'Contact Us | RAD Best Business Group')
 @section('description', 'Contact RAD Best Business Group at Garad City Mall, Wello Sefer, Addis Ababa. Send us a message, call us, or read our frequently asked questions.')
 @section('body_class', 'page-contact')
 
@@ -37,7 +37,7 @@
       <div class="form rv d1">
         <h3>Send Us a Message</h3>
         <p>Tell us what you need and we'll get back to you as soon as we can.</p>
-        {{-- POST /contact — validated by App\Http\Requests\ContactRequest, sent by resources/js/pages/contact.js --}}
+        {{-- POST /contact - validated by App\Http\Requests\ContactRequest, sent by resources/js/pages/contact.js --}}
         <form id="contact-form" action="{{ route('contact.store') }}" method="POST">
           @csrf
           <div class="field"><input placeholder="Full name *" name="name" type="text" required autocomplete="name" value="{{ old('name') }}"></div>

@@ -2,10 +2,10 @@
 
 /*
 |--------------------------------------------------------------------------
-| Coffee page — origins (resources/views/pages/coffee.blade.php → #origins)
+| Coffee page - origins (resources/views/pages/coffee.blade.php → #origins)
 |--------------------------------------------------------------------------
 | id          : panel id; also the deep link, e.g. /coffee#guji
-| altitude    : [min, max] in metres — drawn on the selector's altitude bar
+| altitude    : [min, max] in metres - drawn on the selector's altitude bar
 |               (scale set by 'altitude_scale'); null hides the bar
 | hint        : short cup hint shown on the selector card
 | facts       : key-facts strip under the banner (label => value)
@@ -91,7 +91,7 @@ return [
             'id' => 'guji',
             'tab' => 'Guji',
             'title' => 'Guji',
-            'tagline' => 'Vibrant & distinctive — expressive fruit and floral complexity.',
+            'tagline' => 'Vibrant & distinctive: expressive fruit and floral complexity.',
             'hint' => 'Berry · stone fruit',
             'altitude' => [2100, 2400],
             'image' => ['file' => 'coffee-cherries-hands.jpg', 'w' => 600, 'h' => 800, 'alt' => 'Hands holding ripe coffee cherries'],
@@ -131,7 +131,7 @@ return [
             'id' => 'sidama',
             'tab' => 'Sidama',
             'title' => 'Sidama',
-            'tagline' => 'A legacy of balanced excellence — clean, sweet and clear.',
+            'tagline' => 'A legacy of balanced excellence: clean, sweet and clear.',
             'hint' => 'Citrus · balanced',
             'altitude' => [1700, 2200],
             'image' => ['file' => 'coffee-beds-wide.jpg', 'w' => 600, 'h' => 800, 'alt' => 'Coffee drying on raised beds in Sidama'],

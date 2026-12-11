@@ -4,7 +4,7 @@ New enquiry from the RAD Best Business Group website
 Name: {!! $contact->name !!}
 Phone: {!! $contact->phone !!}
 Email: {!! $contact->email !!}
-Company: {!! $contact->company ?: '—' !!}
+Company: {!! $contact->company ?: 'Not provided' !!}
 
 {!! $contact->message ?: '(no message)' !!}
 

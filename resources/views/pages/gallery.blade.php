@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Gallery — RAD Best Business Group')
+@section('title', 'Gallery | RAD Best Business Group')
 @section('description', 'Photo gallery of RAD Best Business Group: Ethiopian coffee at origin, workspace and furniture from RAD Best Trading, textile manufacturing and our people.')
 @section('body_class', 'page-gallery')
 
@@ -14,7 +14,7 @@
 
 @section('content')
 
-{{-- HERO — 3D photo carousel ring (drag to spin: resources/js/pages/gallery.js) --}}
+{{-- HERO - 3D photo carousel ring (drag to spin: resources/js/pages/gallery.js) --}}
 <header class="hero page gal-hero" id="top">
   <div class="gh-glow" aria-hidden="true"></div>
   <div class="wrap on-dark gh-grid">
@@ -54,7 +54,7 @@
   </div>
 </header>
 
-{{-- CHAPTERS — one fanned photo deck per business; opens the filtered collection --}}
+{{-- CHAPTERS - one fanned photo deck per business; opens the filtered collection --}}
 <section class="gal-chapters" id="chapters">
   <div class="wrap">
     <div class="gc-head">
@@ -81,7 +81,7 @@
   </div>
 </section>
 
-{{-- COLLECTION — filters: resources/js/pages/gallery.js · photo list: config/gallery.php --}}
+{{-- COLLECTION - filters: resources/js/pages/gallery.js · photo list: config/gallery.php --}}
 <section id="photos" class="gal-photos">
   <div class="wrap">
     <div class="gp-head">
@@ -120,7 +120,7 @@
   </div>
 </section>
 
-{{-- VISIT — closing invitation (copy from the former CTA band) --}}
+{{-- VISIT - closing invitation (copy from the former CTA band) --}}
 <section class="gal-visit" id="enquire">
   <div class="wrap">
     <div class="gv-box rv">

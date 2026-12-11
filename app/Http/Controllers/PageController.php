@@ -9,7 +9,7 @@ use Illuminate\View\View;
  */
 class PageController extends Controller
 {
-    /** GET /about — formerly about.html */
+    /** GET /about - formerly about.html */
     public function about(): View
     {
         return view('pages.about', [
@@ -46,7 +46,7 @@ class PageController extends Controller
         return $wall;
     }
 
-    /** GET /coffee — formerly coffee.html */
+    /** GET /coffee - formerly coffee.html */
     public function coffee(): View
     {
         return view('pages.coffee', [
@@ -55,19 +55,19 @@ class PageController extends Controller
         ]);
     }
 
-    /** GET /manufacturing — formerly manufacturing.html */
+    /** GET /manufacturing - formerly manufacturing.html */
     public function manufacturing(): View
     {
         return view('pages.manufacturing');
     }
 
-    /** GET /trading — formerly trading.html */
+    /** GET /trading - formerly trading.html */
     public function trading(): View
     {
         return view('pages.trading');
     }
 
-    /** GET /gallery — formerly gallery.html */
+    /** GET /gallery - formerly gallery.html */
     public function gallery(): View
     {
         $photos = collect(config('gallery.photos'));

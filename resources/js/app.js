@@ -1,5 +1,5 @@
 /* =====================================================================
-   Global entry point — loaded on every page by layouts/app.blade.php.
+   Global entry point - loaded on every page by layouts/app.blade.php.
    Each module guards itself and does nothing when its markup is absent.
    Page-only behaviour lives in resources/js/pages/*.js.
    ===================================================================== */

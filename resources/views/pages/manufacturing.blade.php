@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'RAD Best Manufacturing — Dyed Yarns, Fabrics & Garments')
+@section('title', 'RAD Best Manufacturing | Dyed Yarns, Fabrics & Garments')
 @section('description', 'RAD Best Manufacturing operates a 30,000 m² integrated textile facility in Lege-Tafo, Addis Ababa: yarn dyeing, fabric production and garment manufacturing for local and international markets.')
 @section('body_class', 'page-manufacturing')
 

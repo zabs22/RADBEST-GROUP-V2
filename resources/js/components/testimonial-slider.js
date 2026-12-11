@@ -1,6 +1,6 @@
 import { $$ } from '../utils/dom';
 
-/* ---------- testimonial slider ([data-slider]) — auto-advances every 6.5s, pauses on hover ---------- */
+/* ---------- testimonial slider ([data-slider]) - auto-advances every 6.5s, pauses on hover ---------- */
 export function initTestimonialSliders() {
     $$('[data-slider]').forEach(function (sl) {
         const slides = $$('.ts-slide', sl), btns = $$('.ts-b', sl);

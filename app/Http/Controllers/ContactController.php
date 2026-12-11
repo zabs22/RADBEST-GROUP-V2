@@ -13,14 +13,14 @@ use Throwable;
 
 class ContactController extends Controller
 {
-    /** GET /contact — formerly contact.html */
+    /** GET /contact - formerly contact.html */
     public function show(): View
     {
         return view('pages.contact');
     }
 
     /**
-     * POST /contact — stores the enquiry and emails it to the team.
+     * POST /contact - stores the enquiry and emails it to the team.
      *
      * Answers JSON for the fetch() request made by resources/js/pages/contact.js,
      * and redirects back to the form for browsers without JavaScript.

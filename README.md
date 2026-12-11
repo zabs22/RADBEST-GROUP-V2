@@ -1,4 +1,4 @@
-# RAD Best Business Group — website
+# RAD Best Business Group website
 
 Laravel 12 + Blade + Vite. This is a migration of the original static HTML site. The design is unchanged; see [MIGRATION.md](MIGRATION.md) for how the original files map to the new ones.
 

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'RAD Best Coffee — Specialty Ethiopian Coffee Export')
+@section('title', 'RAD Best Coffee | Specialty Ethiopian Coffee Export')
 @section('description', 'RAD Best Coffee connects global buyers with specialty Ethiopian coffees from Yirgacheffe, Guji and Sidama, with structured quality assurance and reliable export services.')
 @section('body_class', 'page-coffee')
 
