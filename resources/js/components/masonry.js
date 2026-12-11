@@ -1,8 +1,9 @@
 import { $, $$ } from '../utils/dom';
 
 /* ---------- masonry: size each tile's grid rows from its image ratio (no gaps) ----------
-   Used by the gallery page and the trading showroom (.mason). Re-runs after
-   gallery filter clicks / hash changes because hidden tiles change the layout. */
+   Used by the trading showroom (.mason). The gallery page packs its own grid
+   (resources/js/pages/gallery.js). Re-runs after filter clicks / hash changes
+   because hidden tiles change the layout. */
 export function initMasonry() {
     const masons = $$('.mason');
     if (!masons.length) return;

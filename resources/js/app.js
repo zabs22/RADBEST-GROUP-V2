@@ -11,6 +11,7 @@ import { initTestimonialSliders } from './components/testimonial-slider';
 import { initMasonry } from './components/masonry';
 import { initNewsletter } from './components/newsletter';
 import { initHeroSlider } from './components/hero-slider';
+import { initSpotlight } from './components/spotlight';
 
 initNavigation();
 initReveal();
@@ -20,3 +21,4 @@ initTestimonialSliders();
 initMasonry();
 initNewsletter();
 initHeroSlider();
+initSpotlight();

@@ -20,6 +20,13 @@ return [
         'manufacturing' => 'Manufacturing',
     ],
 
+    // Cover photos of each category's "chapter" card (front to back)
+    'covers' => [
+        'coffee' => ['coffee-women-beds.jpg', 'coffee-aerial.jpg', 'coffee-cherries-hands.jpg'],
+        'trading' => ['trade-executive-suite.jpg', 'trade-ring-chandelier.jpg', 'trade-lounge-leather.jpg'],
+        'manufacturing' => ['mfg-weaving-operators.jpg', 'mfg-thread.jpg', 'mfg-ribbons-3.jpg'],
+    ],
+
     'photos' => [
         ['file' => 'coffee-aerial.jpg', 'cat' => 'coffee', 'label' => 'Origin', 'caption' => 'Raised drying beds from above', 'w' => 800, 'h' => 450],
         ['file' => 'coffee-cherries-field.jpg', 'cat' => 'coffee', 'label' => 'Harvest', 'caption' => 'Ripe cherries on the drying bed', 'w' => 800, 'h' => 450],

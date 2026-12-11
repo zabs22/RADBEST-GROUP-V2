@@ -16,7 +16,7 @@
     "src": "public/assets/img/trade-executive-suite.jpg"
   },
   "resources/css/app.css": {
-    "file": "assets/app-U2_5jDNZ.css",
+    "file": "assets/app-CRXGtV0t.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -25,7 +25,7 @@
     ]
   },
   "resources/css/pages/about.css": {
-    "file": "assets/about-VOv24zjf.css",
+    "file": "assets/about-BeH6ax7O.css",
     "src": "resources/css/pages/about.css",
     "isEntry": true,
     "name": "about",
@@ -34,7 +34,7 @@
     ]
   },
   "resources/css/pages/coffee.css": {
-    "file": "assets/coffee-C4aRFJQG.css",
+    "file": "assets/coffee-IbLKTpvD.css",
     "src": "resources/css/pages/coffee.css",
     "isEntry": true,
     "name": "coffee",
@@ -52,7 +52,7 @@
     ]
   },
   "resources/css/pages/gallery.css": {
-    "file": "assets/gallery-3nidNPdY.css",
+    "file": "assets/gallery-CS_-UiFZ.css",
     "src": "resources/css/pages/gallery.css",
     "isEntry": true,
     "name": "gallery",
@@ -61,7 +61,7 @@
     ]
   },
   "resources/css/pages/home.css": {
-    "file": "assets/home-DzciDLQo.css",
+    "file": "assets/home-CgSoLMcX.css",
     "src": "resources/css/pages/home.css",
     "isEntry": true,
     "name": "home",
@@ -88,7 +88,7 @@
     ]
   },
   "resources/js/app.js": {
-    "file": "assets/app-ChnjC1R5.js",
+    "file": "assets/app-D888l99O.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
@@ -97,7 +97,7 @@
     ]
   },
   "resources/js/pages/coffee.js": {
-    "file": "assets/coffee-BLgaeliX.js",
+    "file": "assets/coffee-HeRz1lKj.js",
     "name": "coffee",
     "src": "resources/js/pages/coffee.js",
     "isEntry": true,
@@ -115,7 +115,7 @@
     ]
   },
   "resources/js/pages/gallery.js": {
-    "file": "assets/gallery-CP4yOVSA.js",
+    "file": "assets/gallery-B2tiZZ3z.js",
     "name": "gallery",
     "src": "resources/js/pages/gallery.js",
     "isEntry": true,
