@@ -1,0 +1,36 @@
+/* =====================================================================
+   Floating contact dock - bottom-right on every page
+   (resources/views/components/contact-dock.blade.php)
+   Mail / phone follow the division theme (--navy-2); Telegram and WhatsApp
+   keep their brand colours so visitors recognise them.
+   ===================================================================== */
+.dock{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;flex-direction:column;align-items:center;gap:12px}
+.dock-btn{position:relative;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;color:#fff;
+  box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transition:transform .3s var(--ease),box-shadow .3s ease}
+.dock-btn svg{width:22px;height:22px}
+.dock-btn:hover,.dock-btn:focus-visible{transform:translateY(-3px) scale(1.06);box-shadow:0 16px 30px -10px rgba(0,0,0,.55)}
+.dock-btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.dock-mail,.dock-call{background:var(--navy-2)}
+.dock-tg{background:#2AABEE}
+.dock-wa{width:60px;height:60px;background:#25D366}
+.dock-wa svg{width:32px;height:32px}
+.dock-wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:dockPulse 2.6s ease-out infinite}
+@keyframes dockPulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.5);opacity:0}}
+
+/* label that slides out on hover */
+.dock-tip{position:absolute;right:calc(100% + 12px);top:50%;transform:translate(8px,-50%);white-space:nowrap;padding:7px 12px;border-radius:99px;
+  background:var(--deep);color:#fff;font-size:.78rem;font-weight:700;opacity:0;pointer-events:none;transition:.25s var(--ease)}
+.dock-btn:hover .dock-tip,.dock-btn:focus-visible .dock-tip{opacity:1;transform:translate(0,-50%)}
+
+/* keep clear of the bottom-right controls the pages already have */
+@media (max-width:1420px){.page-home .hero-lux .hl-ctrl{padding-right:92px}}
+.page-home .scroll-cue{right:100px}
+
+@media (max-width:820px){
+  .dock{right:14px;bottom:14px;gap:10px}
+  .dock-btn{width:44px;height:44px}
+  .dock-wa{width:54px;height:54px}
+  .dock-tip{display:none}
+}
+@media (prefers-reduced-motion:reduce){.dock-wa::before{animation:none;display:none}}
+@media print{.dock{display:none}}

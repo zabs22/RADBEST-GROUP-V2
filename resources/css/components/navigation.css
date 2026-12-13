@@ -41,7 +41,7 @@ nav.main:not(.solid):not(.open) .logo .txt{color:var(--white)}
 .has-dd:hover>a svg,.has-dd:focus-within>a svg,.has-dd.open>a svg{transform:rotate(180deg)}
 .dd{position:absolute;top:100%;left:-22px;padding-top:22px;min-width:310px;opacity:0;visibility:hidden;transform:translateY(8px);transition:.3s var(--ease)}
 .has-dd:hover .dd,.has-dd:focus-within .dd,.has-dd.open .dd{opacity:1;visibility:visible;transform:none}
-.dd-in{background:var(--white);border-radius:18px;padding:10px;box-shadow:0 30px 60px -20px rgba(18,53,67,.35),0 0 0 1px var(--line)}
+.dd-in{background:var(--white);border-radius:18px;padding:10px;box-shadow:0 30px 60px -20px rgba(var(--navy-rgb),.35),0 0 0 1px var(--line)}
 nav.main .links .dd-in a{display:block;padding:14px 16px;border-radius:12px;color:var(--ink)!important}
 .dd-in a::after{display:none!important}
 .dd-in a b{display:block;color:var(--navy);font-size:.95rem}

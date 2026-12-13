@@ -9,6 +9,6 @@ export function initReveal() {
         es.forEach(function (e) {
             if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
         });
-    }, { threshold: .12 });
+    }, { threshold: .05, rootMargin: "0px 0px -4% 0px" });
     items.forEach(function (el) { io.observe(el); });
 }

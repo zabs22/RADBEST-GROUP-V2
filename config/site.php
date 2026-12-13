@@ -15,6 +15,16 @@ return [
     // Where contact-form enquiries are emailed (see App\Mail\ContactMessageReceived).
     'contact_recipient' => env('CONTACT_RECIPIENT', 'info@radbesttrading.com'),
 
+    // Floating contact dock (resources/views/components/contact-dock.blade.php).
+    // Change the numbers here only. WhatsApp wants digits only, with the country code.
+    'contact' => [
+        'email' => env('CONTACT_DOCK_EMAIL', 'info@radbesttrading.com'),
+        'phone_tel' => env('CONTACT_DOCK_PHONE', '+251903444440'),
+        'phone_label' => '+251 90 344 4440',
+        'whatsapp' => env('CONTACT_DOCK_WHATSAPP', '251903444440'),
+        'telegram' => env('CONTACT_DOCK_TELEGRAM', 'https://t.me/radbesttradingplc'),
+    ],
+
     // Client logo marquee - public/assets/img/clients/{file}
     'clients' => [
         ['file' => 'eeig.png', 'name' => 'EEIG Construction'],

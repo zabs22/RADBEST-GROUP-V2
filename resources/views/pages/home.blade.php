@@ -10,14 +10,14 @@
 
 @section('content')
 
-<!-- HERO - 3D luxury sector showcase. Order: Manufacturing → Coffee → Trading.
+<!-- HERO - 3D luxury sector showcase. Order: Coffee → Manufacturing → Trading (each with its own colour theme).
      Behaviour: resources/js/components/hero-slider.js · Styles: resources/css/pages/home.css -->
-<header class="hero hero-lux" id="top" data-hero-slider tabindex="0" aria-roledescription="carousel" aria-label="RAD Best Business Group core sectors">
+<header class="hero hero-lux" id="top" data-theme="coffee" data-hero-slider tabindex="0" aria-roledescription="carousel" aria-label="RAD Best Business Group core sectors">
 
   <!-- full-bleed backgrounds (crossfade + mouse parallax) -->
   <div class="hl-bgs" aria-hidden="true">
-    <div class="hl-bg is-active" data-hero-bg style="background-image:url('{{ asset('assets/img/mfg-spinning-hall.jpg') }}')"></div>
-    <div class="hl-bg" data-hero-bg style="background-image:url('{{ asset('assets/img/coffee-team-workers.jpg') }}')"></div>
+    <div class="hl-bg is-active" data-hero-bg style="background-image:url('{{ asset('assets/img/coffee-team-workers.jpg') }}')"></div>
+    <div class="hl-bg" data-hero-bg style="background-image:url('{{ asset('assets/img/mfg-spinning-hall.jpg') }}')"></div>
     <div class="hl-bg" data-hero-bg style="background-image:url('{{ asset('assets/img/trade-executive-suite.jpg') }}')"></div>
   </div>
   <div class="hl-veil" aria-hidden="true"></div>
@@ -26,10 +26,10 @@
   <svg class="hl-threads" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
     <defs>
       <linearGradient id="hlThread" x1="0" x2="1" y1="0" y2="0">
-        <stop offset="0" stop-color="#E4CFA0" stop-opacity="0"/>
-        <stop offset=".3" stop-color="#E4CFA0"/>
-        <stop offset=".72" stop-color="#A9C8E6"/>
-        <stop offset="1" stop-color="#A9C8E6" stop-opacity="0"/>
+        <stop offset="0" style="stop-color:var(--gold)" stop-opacity="0"/>
+        <stop offset=".3" style="stop-color:var(--gold)"/>
+        <stop offset=".72" style="stop-color:var(--sky)"/>
+        <stop offset="1" style="stop-color:var(--sky)" stop-opacity="0"/>
       </linearGradient>
     </defs>
     <path class="th th-a" pathLength="1000" d="M-60 700 C 260 560, 540 840, 840 650 S 1260 430, 1500 540"/>
@@ -53,26 +53,10 @@
     <!-- ===== copy ===== -->
     <div class="hl-copy on-dark">
 
-      <!-- 01 · Textile Manufacturing -->
-      <article class="hl-slide is-active" data-slide aria-hidden="false">
-        <span class="hl-eyebrow"><em>01</em><i></i>RAD Best Manufacturing · Lege-Tafo</span>
-        <h1 class="hl-title" data-split>Precision Production, <span class="serif">Built to Scale.</span></h1>
-        <p class="hl-lead">High-quality dyed yarns, jacquard woven elastic tapes and finished apparel manufactured under one roof at our 30,000 m² integrated facility.</p>
-        <ul class="hl-meta">
-          <li><b>30,000 m²</b><span>Integrated plant</span></li>
-          <li><b>300+</b><span>Skilled employees</span></li>
-          <li><b>Yarn → Garment</b><span>Under one roof</span></li>
-        </ul>
-        <div class="ctas">
-          <a href="{{ route('manufacturing') }}" class="btn btn-sky">Explore Manufacturing <span class="arr">→</span></a>
-          <a href="#divisions" class="btn btn-ghost">Our divisions</a>
-        </div>
-      </article>
-
-      <!-- 02 · Specialty Coffee -->
-      <article class="hl-slide" data-slide aria-hidden="true">
-        <span class="hl-eyebrow"><em>02</em><i></i>RAD Best Coffee · Addis Ababa</span>
-        <h2 class="hl-title" data-split>From Ethiopia, <span class="serif">to the World.</span></h2>
+      <!-- 01 · Specialty Coffee -->
+      <article class="hl-slide is-active" data-slide data-theme="coffee" aria-hidden="false">
+        <span class="hl-eyebrow"><em>01</em><i></i>RAD Best Coffee · Addis Ababa</span>
+        <h1 class="hl-title" data-split>From Ethiopia, <span class="serif">to the World.</span></h1>
         <p class="hl-lead">Connecting international buyers with premium specialty coffees from Yirgacheffe, Guji and Sidama through responsible sourcing, meticulous cupping and dependable export.</p>
         <ul class="hl-meta">
           <li><b>3</b><span>Highland origins</span></li>
@@ -85,8 +69,24 @@
         </div>
       </article>
 
+      <!-- 02 · Textile Manufacturing -->
+      <article class="hl-slide" data-slide data-theme="manufacturing" aria-hidden="true">
+        <span class="hl-eyebrow"><em>02</em><i></i>RAD Best Manufacturing · Lege-Tafo</span>
+        <h2 class="hl-title" data-split>Precision Production, <span class="serif">Built to Scale.</span></h2>
+        <p class="hl-lead">High-quality dyed yarns, jacquard woven elastic tapes and finished apparel manufactured under one roof at our 30,000 m² integrated facility.</p>
+        <ul class="hl-meta">
+          <li><b>30,000 m²</b><span>Integrated plant</span></li>
+          <li><b>300+</b><span>Skilled employees</span></li>
+          <li><b>Yarn → Garment</b><span>Under one roof</span></li>
+        </ul>
+        <div class="ctas">
+          <a href="{{ route('manufacturing') }}" class="btn btn-sky">Explore Manufacturing <span class="arr">→</span></a>
+          <a href="#divisions" class="btn btn-ghost">Our divisions</a>
+        </div>
+      </article>
+
       <!-- 03 · Trading & Interior Solutions -->
-      <article class="hl-slide" data-slide aria-hidden="true">
+      <article class="hl-slide" data-slide data-theme="trading" aria-hidden="true">
         <span class="hl-eyebrow"><em>03</em><i></i>RAD Best Trading · Garad City Mall</span>
         <h2 class="hl-title" data-split>Inspiring Workspaces, <span class="serif">Turnkey Delivery.</span></h2>
         <p class="hl-lead">Modern luxury executive office furniture, architectural glass, FSL LED lighting, window blinds and acoustic carpets with professional installation across Ethiopia.</p>
@@ -110,22 +110,22 @@
 
         <figure class="hl-card" data-hero-card data-pos="0">
           <div class="hl-card-in">
-            <img src="{{ asset('assets/img/t/mfg-yarn-cones.jpg') }}" alt="" width="650" height="800">
+            <img src="{{ asset('assets/img/t/coffee-cherries-hands.jpg') }}" alt="" width="600" height="800">
             <span class="hl-sheen"></span>
             <span class="hl-card-no">01</span>
-            <figcaption><small>Manufacturing</small><b>Dyed yarns to finished garments</b></figcaption>
+            <figcaption><small>Specialty Coffee</small><b>Yirgacheffe · Guji · Sidama</b></figcaption>
           </div>
-          <div class="hl-chip"><b>30,000 m²</b><span>Lege-Tafo plant</span></div>
+          <div class="hl-chip"><b>3 origins</b><span>Export grade</span></div>
         </figure>
 
         <figure class="hl-card" data-hero-card data-pos="1">
           <div class="hl-card-in">
-            <img src="{{ asset('assets/img/t/coffee-cherries-hands.jpg') }}" alt="" width="600" height="800">
+            <img src="{{ asset('assets/img/t/mfg-yarn-cones.jpg') }}" alt="" width="650" height="800">
             <span class="hl-sheen"></span>
             <span class="hl-card-no">02</span>
-            <figcaption><small>Specialty Coffee</small><b>Yirgacheffe · Guji · Sidama</b></figcaption>
+            <figcaption><small>Manufacturing</small><b>Dyed yarns to finished garments</b></figcaption>
           </div>
-          <div class="hl-chip"><b>3 origins</b><span>Export grade</span></div>
+          <div class="hl-chip"><b>30,000 m²</b><span>Lege-Tafo plant</span></div>
         </figure>
 
         <figure class="hl-card" data-hero-card data-pos="2">
@@ -153,8 +153,8 @@
   <!-- controls: sector tabs with built-in progress + arrows -->
   <div class="wrap hl-ctrl">
     <div class="hl-tabs" role="tablist" aria-label="Choose a sector">
-      <button class="hl-tab is-active" type="button" role="tab" aria-selected="true" data-slide-dot><em>01</em><span>Manufacturing</span><i class="hl-bar"><i></i></i></button>
-      <button class="hl-tab" type="button" role="tab" aria-selected="false" data-slide-dot><em>02</em><span>Coffee</span><i class="hl-bar"><i></i></i></button>
+      <button class="hl-tab is-active" type="button" role="tab" aria-selected="true" data-slide-dot><em>01</em><span>Coffee</span><i class="hl-bar"><i></i></i></button>
+      <button class="hl-tab" type="button" role="tab" aria-selected="false" data-slide-dot><em>02</em><span>Manufacturing</span><i class="hl-bar"><i></i></i></button>
       <button class="hl-tab" type="button" role="tab" aria-selected="false" data-slide-dot><em>03</em><span>Trading</span><i class="hl-bar"><i></i></i></button>
     </div>
     <div class="hl-arrows">
@@ -173,19 +173,19 @@
   <div class="wrap about-grid">
     <div class="wl-media rv">
       <div class="wl-panels">
-        <a class="wl-panel is-open" href="{{ route('manufacturing') }}">
-          <img src="{{ asset('assets/img/t/mfg-facility-overview.jpg') }}" alt="RAD Best Manufacturing 30,000 m² integrated plant in Lege-Tafo" width="800" height="533" loading="lazy">
-          <span class="wl-num">01</span>
-          <span class="wl-vert">Manufacturing</span>
-          <span class="wl-body"><small>RAD Best Manufacturing</small><b>30,000 m²</b><span>Integrated plant · Lege-Tafo</span></span>
-        </a>
-        <a class="wl-panel" href="{{ route('coffee') }}">
+        <a class="wl-panel is-open t-coffee" href="{{ route('coffee') }}">
           <img src="{{ asset('assets/img/t/coffee-cherries-hands.jpg') }}" alt="Specialty Ethiopian coffee cherries at origin" width="600" height="800" loading="lazy">
-          <span class="wl-num">02</span>
+          <span class="wl-num">01</span>
           <span class="wl-vert">Coffee Export</span>
           <span class="wl-body"><small>RAD Best Coffee</small><b>3 origins</b><span>Yirgacheffe · Guji · Sidama</span></span>
         </a>
-        <a class="wl-panel" href="{{ route('trading') }}">
+        <a class="wl-panel t-mfg" href="{{ route('manufacturing') }}">
+          <img src="{{ asset('assets/img/t/mfg-facility-overview.jpg') }}" alt="RAD Best Manufacturing 30,000 m² integrated plant in Lege-Tafo" width="800" height="533" loading="lazy">
+          <span class="wl-num">02</span>
+          <span class="wl-vert">Manufacturing</span>
+          <span class="wl-body"><small>RAD Best Manufacturing</small><b>30,000 m²</b><span>Integrated plant · Lege-Tafo</span></span>
+        </a>
+        <a class="wl-panel t-trd" href="{{ route('trading') }}">
           <img src="{{ asset('assets/img/t/trade-executive-curved.jpg') }}" alt="Modern executive office solutions from RAD Best Trading" width="800" height="450" loading="lazy">
           <span class="wl-num">03</span>
           <span class="wl-vert">Trading &amp; Interiors</span>
@@ -271,8 +271,8 @@
          and dots run on the same loop. Styles: home.css → .gc-band --}}
     <div class="gc-band rv">
       <div class="gc-bgs" aria-hidden="true">
-        <img src="{{ asset('assets/img/mfg-facility-overview.jpg') }}" alt="" width="1600" height="1067" loading="lazy">
         <img src="{{ asset('assets/img/coffee-beds-wide.jpg') }}" alt="" loading="lazy">
+        <img src="{{ asset('assets/img/mfg-facility-overview.jpg') }}" alt="" width="1600" height="1067" loading="lazy">
         <img src="{{ asset('assets/img/trade-conference-boardroom.jpg') }}" alt="" loading="lazy">
       </div>
 
@@ -284,13 +284,13 @@
       </div>
 
       <ul class="gc-chips">
-        <li><i aria-hidden="true">◆</i><b>30,000 m²</b><span>Integrated textile plant</span></li>
         <li><i aria-hidden="true">◆</i><b>3 origins</b><span>Yirgacheffe · Guji · Sidama</span></li>
+        <li><i aria-hidden="true">◆</i><b>30,000 m²</b><span>Integrated textile plant</span></li>
         <li><i aria-hidden="true">◆</i><b>Turnkey</b><span>Workspace delivery &amp; installation</span></li>
       </ul>
 
       <div class="gc-now" aria-hidden="true">
-        <span class="gc-labels"><span>Manufacturing · Lege-Tafo</span><span>Coffee · Highland origins</span><span>Trading · Garad City Mall</span></span>
+        <span class="gc-labels"><span>Coffee · Highland origins</span><span>Manufacturing · Lege-Tafo</span><span>Trading · Garad City Mall</span></span>
         <span class="gc-dots"><i></i><i></i><i></i></span>
       </div>
     </div>

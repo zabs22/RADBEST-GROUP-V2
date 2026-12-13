@@ -10,8 +10,29 @@
   --paper:#F7F7F5;
   --white:#FFFFFF;
   --cherry:#9E2A2B;    /* used sparingly, drawn from the coffee photos */
-  --line:rgba(18,53,67,.12);
+  --navy-rgb:18,53,67; --navy-2:#1d4a5b; --deep:#0B1F28; --deep-rgb:11,31,40;
+  --line:rgba(var(--navy-rgb),.12);
   --r:22px;            /* default card radius */
   --max:1240px;        /* container max width */
   --ease:cubic-bezier(.2,.7,.2,1);
+}
+
+/* =====================================================================
+   Division colour themes - each line of business owns one palette and
+   every page of that division inherits it by re-pointing the tokens above.
+     Coffee         raw coffee bean (roasted brown + crema)
+     Manufacturing  blue
+     Trading        RAD Best light green / turquoise
+   ===================================================================== */
+body.page-coffee{
+  --navy:#3B2418; --navy-rgb:59,36,24; --navy-2:#5A3824; --ink:#2A1A12; --deep:#1E120B; --deep-rgb:30,18,11;
+  --sky:#D9B38C; --slate:#6E5A4E; --stone:#EAE3DA; --cherry:#9E2A2B;
+}
+body.page-manufacturing{
+  --navy:#0F3D75; --navy-rgb:15,61,117; --navy-2:#1D5FAE; --ink:#0B2748; --deep:#071B35; --deep-rgb:7,27,53;
+  --sky:#8DBBF0; --slate:#55677D; --stone:#E1E8F0;
+}
+body.page-trading{
+  --navy:#0B5A51; --navy-rgb:11,90,81; --navy-2:#148575; --ink:#083F39; --deep:#052B27; --deep-rgb:5,43,39;
+  --sky:#6FE3C8; --slate:#4F6E69; --stone:#DDEDE9;
 }

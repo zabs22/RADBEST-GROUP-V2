@@ -16,6 +16,7 @@
   <x-slot:ctas>
       <a href="#offer" class="btn btn-sky">What we offer <span class="arr">→</span></a>
       <a href="#showroom" class="btn btn-ghost">Browse the showroom</a>
+      <a href="https://www.radbesttrading.com/" target="_blank" rel="noopener" class="btn btn-ghost" title="Visit the RAD Best Trading website">Visit www.radbesttrading.com <span class="arr" aria-hidden="true">↗</span></a>
   </x-slot:ctas>
   <x-slot:stats>
       <div><b>7+</b><small>Product categories</small></div>
@@ -120,7 +121,7 @@
           <h3>We Source Workplace Products From Trusted Manufacturers.</h3>
           <p>Discover our comprehensive catalog of commercial furniture, architectural glass, lighting and custom fit-outs on our dedicated trading platform.</p>
           <div class="ctas">
-            <a href="https://radbesttrading.com/" target="_blank" rel="noopener" class="btn btn-sky">Explore our RAD Best Trading <span class="arr">→</span></a>
+            <a href="https://www.radbesttrading.com/" target="_blank" rel="noopener" class="btn btn-sky">Explore our RAD Best Trading <span class="arr">→</span></a>
             <a href="{{ route('contact') }}" class="btn btn-ghost">Talk to our team</a>
           </div>
         </div>

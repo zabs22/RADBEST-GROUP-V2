@@ -5,7 +5,7 @@
 .hero{position:relative;margin:-78px 0 0;min-height:100vh;min-height:100svh;color:var(--white);display:flex;align-items:flex-end;overflow:hidden;background:var(--navy)}
 .hero .bg{position:absolute;inset:0;background:center 40%/cover no-repeat;transform:scale(1.08);animation:kb 18s ease-out forwards}
 @keyframes kb{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,53,67,.82) 0%,rgba(18,53,67,.45) 60%,rgba(18,53,67,.25) 100%),linear-gradient(180deg,rgba(18,53,67,.55) 0%,rgba(18,53,67,.15) 40%,rgba(18,53,67,.85) 80%,var(--navy) 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(var(--navy-rgb),.82) 0%,rgba(var(--navy-rgb),.45) 60%,rgba(var(--navy-rgb),.25) 100%),linear-gradient(180deg,rgba(var(--navy-rgb),.55) 0%,rgba(var(--navy-rgb),.15) 40%,rgba(var(--navy-rgb),.85) 80%,var(--navy) 100%)}
 .hero .wrap{position:relative;z-index:2;width:100%;padding-top:180px;padding-bottom:56px}
 .hero h1{color:var(--white);font-size:clamp(2.7rem,7.2vw,6.4rem);max-width:13ch;margin:22px 0 26px;letter-spacing:-.04em}
 .hero h1 .serif{color:var(--sky)}

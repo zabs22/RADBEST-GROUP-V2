@@ -16,7 +16,7 @@
     "src": "public/assets/img/trade-executive-suite.jpg"
   },
   "resources/css/app.css": {
-    "file": "assets/app-CRXGtV0t.css",
+    "file": "assets/app-BEqVWKcd.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -34,7 +34,7 @@
     ]
   },
   "resources/css/pages/coffee.css": {
-    "file": "assets/coffee-IbLKTpvD.css",
+    "file": "assets/coffee-Crl2KNdW.css",
     "src": "resources/css/pages/coffee.css",
     "isEntry": true,
     "name": "coffee",
@@ -61,7 +61,7 @@
     ]
   },
   "resources/css/pages/home.css": {
-    "file": "assets/home-CgSoLMcX.css",
+    "file": "assets/home-DHiAoohj.css",
     "src": "resources/css/pages/home.css",
     "isEntry": true,
     "name": "home",
@@ -88,7 +88,7 @@
     ]
   },
   "resources/js/app.js": {
-    "file": "assets/app-D888l99O.js",
+    "file": "assets/app-DGQdbhJ7.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,

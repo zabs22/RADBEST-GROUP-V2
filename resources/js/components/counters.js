@@ -8,7 +8,7 @@ export function initCounters() {
     const co = new IntersectionObserver(function (es) {
         es.forEach(function (e) {
             if (!e.isIntersecting) return;
-            const el = e.target, to = +el.dataset.to, t0 = performance.now(), d = 1600;
+            const el = e.target, to = +el.dataset.to, t0 = performance.now(), d = 1100;
             const tick = function (t) {
                 const p = Math.min((t - t0) / d, 1);
                 el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))).toLocaleString('en-US');

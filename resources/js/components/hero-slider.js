@@ -10,7 +10,8 @@
    - Auto-advances; pauses while the cards or copy are hovered or focused,
      and while the tab is hidden, then resumes with the time that was left.
    ===================================================================== */
-const DURATION = 7000;
+const DURATION = 6000; // each sector stays up for 6s, the same every time
+const MIN_RESUME = 3000; // after a hover/focus pause, always leave at least this long to read
 
 export function initHeroSlider() {
     const root = document.querySelector('[data-hero-slider]');
@@ -54,6 +55,7 @@ export function initHeroSlider() {
             t.classList.toggle('is-active', k === next);
             t.setAttribute('aria-selected', k === next ? 'true' : 'false');
         });
+        root.dataset.theme = slides[next].dataset.theme || root.dataset.theme;
         mark(bgs, next);
         mark(ghosts, next);
 
@@ -94,7 +96,7 @@ export function initHeroSlider() {
     function release(reason) {
         if (!holds.delete(reason) || holds.size) return;
         root.classList.remove('is-paused');
-        schedule(remaining);
+        schedule(Math.max(remaining, MIN_RESUME));
     }
 
     cards.forEach((c, k) => c.addEventListener('click', () => {

@@ -25,6 +25,8 @@
 
 <x-site-footer />
 
+<x-contact-dock />
+
 @stack('scripts')
 </body>
 </html>
