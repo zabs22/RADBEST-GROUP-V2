@@ -29,7 +29,7 @@ class SiteTest extends TestCase
             'coffee' => ['/coffee', 'page-coffee', 'Yirgacheffe Gedeb Halo Hartume'],
             'manufacturing' => ['/manufacturing', 'page-manufacturing', 'Threads, Tapes'],
             'trading' => ['/trading', 'page-trading', 'Wacker Sealant'],
-            'gallery' => ['/gallery', 'page-gallery', 'Showing <b>49</b> photos'],
+            'gallery' => ['/gallery', 'page-gallery', 'The Group, <span class="serif">in Pictures.</span>'],
             'contact' => ['/contact', 'page-contact', 'Send us a message'],
         ];
     }
@@ -66,11 +66,30 @@ class SiteTest extends TestCase
 
     public function test_gallery_filter_counts_match_the_photo_list(): void
     {
+        $photos = collect(config('gallery.photos'));
+        $counts = $photos->countBy('cat');
+
+        $response = $this->get('/gallery')
+            ->assertSee('Showing <b>'.$photos->count().'</b>', false)
+            ->assertSee('All<i>'.$photos->count().'</i>', false);
+
+        foreach (config('gallery.categories') as $cat => $label) {
+            $response->assertSee(e($label).'<i>'.$counts[$cat].'</i>', false);
+        }
+    }
+
+    public function test_gallery_includes_the_trading_photos_from_radbesttrading(): void
+    {
+        $this->assertGreaterThanOrEqual(30, collect(config('gallery.photos'))->where('cat', 'trading')->count());
+
+        foreach (collect(config('gallery.photos'))->pluck('file') as $file) {
+            $this->assertFileExists(public_path('assets/img/'.$file));
+            $this->assertFileExists(public_path('assets/img/t/'.$file));
+        }
+
         $this->get('/gallery')
-            ->assertSee('All photos<i>49</i>', false)
-            ->assertSee('Coffee<i>14</i>', false)
-            ->assertSee('Trading &amp; furniture<i>20</i>', false)
-            ->assertSee('Manufacturing<i>15</i>', false);
+            ->assertSee('trade-carpet-office.jpg', false)
+            ->assertSee('trade-blinds-boardroom.jpg', false);
     }
 
     public function test_navigation_marks_the_current_section_active(): void
@@ -80,31 +99,44 @@ class SiteTest extends TestCase
         $this->get('/contact')->assertSee('class="mob-only active"', false);
     }
 
-    public function test_home_page_has_romina_hero_slider_and_triad_media(): void
+    public function test_home_hero_shows_coffee_then_manufacturing_then_trading(): void
     {
         $this->get('/')
             ->assertOk()
-            ->assertSee('class="hero hero-slider"', false)
+            ->assertSee('class="hero hero-lux"', false)
             ->assertSee('data-hero-slider', false)
-            ->assertSee('01 / 03', false)
-            ->assertSee('class="hero-progress"', false)
-            ->assertSee('class="hero-arrows"', false)
-            ->assertSee('class="about-media triad rv"', false)
-            ->assertSee('mfg-facility-overview.jpg', false)
-            ->assertSee('coffee-cherries-hands.jpg', false)
-            ->assertSee('trade-executive-curved.jpg', false)
-            ->assertSee('One standard across three sectors', false)
-            ->assertSee('Group capability', false)
-            ->assertDontSee('Built for <span class="serif">What\'s Next.</span>', false);
+            ->assertSee('class="hl-slide is-active" data-slide data-theme="coffee"', false)
+            ->assertSeeInOrder([
+                'data-slide data-theme="coffee"',
+                'data-slide data-theme="manufacturing"',
+                'data-slide data-theme="trading"',
+            ], false)
+            ->assertSee('class="who-lux"', false)
+            ->assertSee('Group capability', false);
     }
 
-    public function test_about_page_uses_triad_media_and_updated_sections(): void
+    public function test_every_page_has_the_floating_contact_dock(): void
+    {
+        $c = config('site.contact');
+
+        foreach (['/', '/coffee', '/manufacturing', '/trading', '/gallery', '/contact'] as $uri) {
+            $this->get($uri)
+                ->assertOk()
+                ->assertSee('class="dock"', false)
+                ->assertSee('mailto:'.$c['email'], false)
+                ->assertSee('tel:'.$c['phone_tel'], false)
+                ->assertSee($c['telegram'], false)
+                ->assertSee('https://wa.me/'.$c['whatsapp'], false);
+        }
+    }
+
+    public function test_about_page_uses_the_redesigned_sections(): void
     {
         $this->get('/about')
             ->assertOk()
-            ->assertSee('class="about-media triad rv"', false)
-            ->assertSee('Founded in 2021 and headquartered at Garad City Mall in Addis Ababa', false)
-            ->assertSee('class="sector-trio rv d3"', false)
+            ->assertSee('class="hero page about-hero"', false)
+            ->assertSee('class="story-lux', false)
+            ->assertSee('Founded in 2021', false)
             ->assertDontSee('id="together"', false);
     }
 
@@ -130,8 +162,8 @@ class SiteTest extends TestCase
             ->assertSee('trade-offer-facade.jpg', false)
             ->assertSee('class="offer span-all featured rv d1"', false)
             ->assertSee('trade-conference-boardroom.jpg', false)
-            ->assertSee('Explore our RAD Best Trading', false)
-            ->assertSee('https://radbesttrading.com/', false);
+            ->assertSee('Explore Our Full Range', false)
+            ->assertSee('href="https://www.radbesttrading.com/" target="_blank" rel="noopener"', false);
     }
 
     public function test_contact_form_stores_the_enquiry_and_emails_the_team(): void

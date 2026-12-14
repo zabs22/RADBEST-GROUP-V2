@@ -22,7 +22,8 @@ return [
         'phone_tel' => env('CONTACT_DOCK_PHONE', '+251903444440'),
         'phone_label' => '+251 90 344 4440',
         'whatsapp' => env('CONTACT_DOCK_WHATSAPP', '251903444440'),
-        'telegram' => env('CONTACT_DOCK_TELEGRAM', 'https://t.me/radbesttradingplc'),
+        // Telegram opens a chat with the same number (works when that account can be found by phone).
+        'telegram' => env('CONTACT_DOCK_TELEGRAM', 'https://t.me/+251903444440'),
     ],
 
     // Client logo marquee - public/assets/img/clients/{file}

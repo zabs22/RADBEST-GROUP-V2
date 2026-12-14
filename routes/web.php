@@ -46,3 +46,4 @@ Route::permanentRedirect('/rad.html', '/');
 foreach (['about', 'coffee', 'manufacturing', 'trading', 'gallery', 'contact'] as $page) {
     Route::permanentRedirect("/{$page}.html", "/{$page}");
 }
+

@@ -7,11 +7,13 @@
      leaves the front flies round the back (.is-out), and going backwards the
      card coming forward flies in from the left (.is-in).
    - Pointer position is eased into --mx / --my for tilt and parallax.
-   - Auto-advances; pauses while the cards or copy are hovered or focused,
-     and while the tab is hidden, then resumes with the time that was left.
+   - Auto-advances every DURATION ms; pauses while the cards or copy are hovered
+     or focused, and while the tab is hidden, then resumes with exactly the time
+     that was left. The tab progress bar (CSS, --hl-dur) is restarted together
+     with the timer, so the bar and the slide change always agree, also on a
+     slow first load where the script starts after the page has painted.
    ===================================================================== */
-const DURATION = 6000; // each sector stays up for 6s, the same every time
-const MIN_RESUME = 3000; // after a hover/focus pause, always leave at least this long to read
+const DURATION = 3000; // every division stays up for 3s; the change itself takes well under a second
 
 export function initHeroSlider() {
     const root = document.querySelector('[data-hero-slider]');
@@ -96,7 +98,7 @@ export function initHeroSlider() {
     function release(reason) {
         if (!holds.delete(reason) || holds.size) return;
         root.classList.remove('is-paused');
-        schedule(Math.max(remaining, MIN_RESUME));
+        schedule(remaining);
     }
 
     cards.forEach((c, k) => c.addEventListener('click', () => {
@@ -126,6 +128,13 @@ export function initHeroSlider() {
 
     // Initial state: the markup already shows slide 0; replay its entrance.
     slides.forEach((s, k) => { if (k !== 0) s.inert = true; });
+    // The first tab's bar started when the page painted; restart it now so it
+    // runs on the same clock as the timer scheduled below.
+    if (tabs[0]) {
+        tabs[0].classList.remove('is-active');
+        void tabs[0].offsetWidth;
+        tabs[0].classList.add('is-active');
+    }
     if (!reduceMotion) {
         slides[0].classList.remove('is-active');
         bgs[0]?.classList.remove('is-active');
