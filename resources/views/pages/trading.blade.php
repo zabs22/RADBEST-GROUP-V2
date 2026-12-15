@@ -96,7 +96,7 @@
         </div>
       </article>
       <article class="offer rv d1">
-        <div class="ph"><img src="{{ asset('assets/img/t/trade-offer-sealant.jpg') }}" alt="WACKER GP General Purpose silicone sealant cartridge" width="800" height="1067" loading="lazy" style="object-position:center 58%"></div>
+        <div class="ph"><img src="{{ asset('assets/img/t/trade-sealant.jpg') }}" alt="Applying silicone sealant to a window frame with a caulking gun" width="800" height="620" loading="lazy" style="object-position:center 40%"></div>
         <div class="tx">
           <span class="tagline">05 · Sealants</span>
           <h3>Wacker Sealant</h3>
