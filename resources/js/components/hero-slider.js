@@ -7,8 +7,7 @@
      leaves the front flies round the back (.is-out), and going backwards the
      card coming forward flies in from the left (.is-in).
    - Pointer position is eased into --mx / --my for tilt and parallax.
-   - Auto-advances every DURATION ms; pauses while the cards or copy are hovered
-     or focused, and while the tab is hidden, then resumes with exactly the time
+   - Auto-advances every DURATION ms; pauses only for keyboard focus, and while the tab is hidden, then resumes with exactly the time
      that was left. The tab progress bar (CSS, --hl-dur) is restarted together
      with the timer, so the bar and the slide change always agree, also on a
      slow first load where the script starts after the page has painted.
@@ -114,12 +113,9 @@ export function initHeroSlider() {
         if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1, -1); }
     });
 
-    // Pause while the visitor is reading or looking at the cards - not for the
-    // whole full-screen hero, or the slider would never move on a desktop.
-    root.querySelectorAll('.hl-copy, .hl-stage').forEach((area) => {
-        area.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hold('hover'); });
-        area.addEventListener('pointerleave', () => release('hover'));
-    });
+    // No pause on hover or touch: the slider keeps its own rhythm and the page
+    // scrolls freely over it. It only holds for keyboard focus (so a screen-reader
+    // or keyboard user is not moved on mid-sentence) and while the tab is hidden.
     root.addEventListener('focusin', (e) => { if (e.target.matches(':focus-visible')) hold('focus'); });
     root.addEventListener('focusout', (e) => { if (!root.contains(e.relatedTarget)) release('focus'); });
     document.addEventListener('visibilitychange', () => (document.hidden ? hold('hidden') : release('hidden')));

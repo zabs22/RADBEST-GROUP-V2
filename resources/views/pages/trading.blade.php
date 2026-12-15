@@ -14,9 +14,8 @@
   <x-slot:title>Workspace &amp; Interior Solutions <span class="serif">for Modern Businesses.</span></x-slot:title>
   A well-designed workspace supports productivity, collaboration and the professional image of an organization. We supply furniture and interior solutions that combine functionality, durability and contemporary design.
   <x-slot:ctas>
-      <a href="#offer" class="btn btn-sky">What we offer <span class="arr">→</span></a>
+      <a href="https://www.radbesttrading.com/" target="_blank" rel="noopener" class="btn btn-sky" title="Visit the RAD Best Trading website">Visit Website <span class="arr">→</span></a>
       <a href="#showroom" class="btn btn-ghost">Browse the showroom</a>
-      <a href="https://www.radbesttrading.com/" target="_blank" rel="noopener" class="btn btn-ghost" title="Visit the RAD Best Trading website">Visit Website <span class="arr" aria-hidden="true">↗</span></a>
   </x-slot:ctas>
   <x-slot:stats>
       <div><b>7+</b><small>Product categories</small></div>

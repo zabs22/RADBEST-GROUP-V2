@@ -485,3 +485,40 @@
 .page-home .wl-panel.t-coffee::after{background:linear-gradient(180deg,rgba(30,18,11,.15) 0%,rgba(30,18,11,.25) 45%,rgba(30,18,11,.92) 100%)}
 .page-home .wl-panel.t-mfg::after{background:linear-gradient(180deg,rgba(7,27,53,.15) 0%,rgba(7,27,53,.25) 45%,rgba(7,27,53,.92) 100%)}
 .page-home .wl-panel.t-trd::after{background:linear-gradient(180deg,rgba(5,43,39,.15) 0%,rgba(5,43,39,.25) 45%,rgba(5,43,39,.92) 100%)}
+
+/* =====================================================================
+   HERO FIT - the hero scales with the viewport HEIGHT as well as its width,
+   so browser zoom (which shrinks the CSS viewport) and short laptop screens
+   keep the copy, the three buttons, the stage and the tab controls on screen.
+   Placed last on purpose: it refines the sizes set above.
+   ===================================================================== */
+.page-home .hero-lux{touch-action:pan-y;--cw:clamp(170px,min(19vw,31vh),300px)}
+.page-home .hero-lux .hl-grid{padding-top:clamp(88px,13vh,120px);padding-bottom:clamp(92px,15vh,136px)}
+.page-home .hl-stage{height:min(580px,64vh)}
+.page-home .hero-lux .hl-title{font-size:clamp(2rem,min(4.6vw,7.4vh),4.5rem);margin:clamp(12px,2.4vh,20px) 0 clamp(12px,2.2vh,20px)}
+.page-home .hero-lux .hl-lead{font-size:clamp(.9rem,min(1.2vw,2.1vh),1.06rem);line-height:1.55}
+.page-home .hl-meta{margin-top:clamp(14px,3vh,26px)}
+.page-home .hl-meta li{padding-top:clamp(10px,2vh,16px)}
+.page-home .hl-meta b{font-size:clamp(.92rem,1.5vh + .3rem,1.08rem)}
+.page-home .hero-lux .ctas{gap:10px;margin-top:clamp(16px,3.2vh,28px)}
+.page-home .hero-lux .ctas .btn{padding:clamp(10px,1.6vh,13px) clamp(16px,1.6vw,22px);font-size:.88rem;gap:10px}
+.page-home .hero-lux .ctas .btn .arr{width:24px;height:24px}
+@media (max-width:1100px){.page-home .hero-lux{--cw:clamp(170px,min(22vw,30vh),260px)}}
+@media (max-width:900px){
+  .page-home .hero-lux{--cw:clamp(140px,min(38vw,24vh),220px)}
+  .page-home .hero-lux .hl-grid{padding-top:clamp(92px,13vh,112px);padding-bottom:clamp(96px,14vh,124px)}
+  .page-home .hl-stage{height:calc(var(--ch) + 120px)}
+  .page-home .hero-lux .hl-title{font-size:clamp(1.9rem,min(8.2vw,7.4vh + 1.2rem),3.2rem)}
+}
+@media (max-width:560px){.page-home .hero-lux .ctas .btn{font-size:.84rem;padding:10px 16px}}
+
+/* never let a long eyebrow / lead push the copy wider than the screen */
+.page-home .hl-copy{min-width:0;grid-template-columns:minmax(0,1fr)}
+.page-home .hl-eyebrow{flex-wrap:wrap;gap:6px 14px;letter-spacing:.18em}
+.page-home .hl-eyebrow i{flex:none}
+@media (max-width:560px){.page-home .hl-eyebrow{font-size:.68rem;letter-spacing:.12em}.page-home .hl-eyebrow i{display:none}}
+/* short screens (laptops, browser zoom-in): drop the fact strip so the buttons stay in view */
+@media (max-height:640px){
+  .page-home .hl-meta{display:none}
+  .page-home .hl-stage{height:min(460px,60vh)}
+}
